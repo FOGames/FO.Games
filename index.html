@@ -5,31 +5,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Free Online Games - Play Now on FO.Games</title>
-  
-  <!-- Open Graph Meta Tags | وسوم الميتا لوسائل التواصل الاجتماعي -->
+
+  <!-- Open Graph Meta Tags -->
   <meta property="og:site_name" content="FO.Games" />
   <meta property="og:title" content="FO.Games | Free Online Games - Play instantly without registration" />
   <meta property="og:image" content="https://fogames.github.io/FO.Games/android-chrome-512x512.png" />
   <meta name="twitter:image" content="https://fogames.github.io/FO.Games/android-chrome-512x512.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="description" content="Play thousands of free online games instantly. No download required. Enjoy action, racing, puzzle, sports, and more on FO.Games." />
 
-  <!-- Favicon & Icons | أيقونات الموقع والمفضلة -->
+  <!-- Favicon & Icons -->
   <link rel="icon" href="/FO.Games/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/FO.Games/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/FO.Games/favicon-16x16.png" />
   <link rel="apple-touch-icon" href="/FO.Games/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
 
-  <!-- Google Fonts | خطوط جوجل -->
+  <!-- Fonts & Icons -->
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-  
-  <!-- Font Awesome Icons | أيقونات فونت أوسوم -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-  <!-- Web App Manifest | ملف تعريف تطبيق الويب -->
-  <link rel="manifest" href="manifest.json" />
-  <meta name="description" content="Play thousands of free online games instantly. No download required. Enjoy action, racing, puzzle, sports, and more on FO.Games." />
-
-  <!-- Google Analytics | إحصائيات جوجل -->
+  <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-MZ0LRGTJJK"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -38,7 +34,7 @@
     gtag("config", "G-MZ0LRGTJJK");
   </script>
 
-  <!-- Structured Data (Schema.org) | البيانات المنظمة لمحركات البحث -->
+  <!-- Structured Data -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -49,38 +45,33 @@
     }
   </script>
 
-  <!-- QR Code Generator Library | مكتبة توليد رموز QR -->
+  <!-- QR Code Library & Main Stylesheet -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-  
-  <!-- Main Stylesheet | ملف التنسيقات الرئيسي CSS -->
   <link rel="stylesheet" href="style.css?v=2.0.1" />
 </head>
 
 <body>
-
   <!-- عنصر ترجمة جوجل المخفي -->
   <div id="google_translate_element" style="display: none"></div>
-  
-  <!-- شريط التنقل العلوي (Header) -->
+
+  <!-- شريط التنقل العلوي -->
   <header class="header" dir="ltr">
     <a href="#" class="logo">
       <img id="icon-logo" src="./icon.png" alt="logo icon" />FO.Games
     </a>
-    
-    <!-- صندوق البحث -->
+
     <div class="search-box">
       <i class="fa-solid fa-magnifying-glass"></i>
       <input type="text" id="search-input" placeholder="Search your favorite games..." />
+      <div id="search-suggestions" class="search-suggestions" role="listbox" aria-label="Search suggestions"></div>
     </div>
 
-    <!-- زر القائمة المتجاوبة للموبايل -->
     <div class="menudiv">
       <i class="fa-solid fa-bars active"></i>
       <i class="fa-solid fa-xmark" id="xmark"></i>
     </div>
 
-    <!-- أزرار التحكم والخيارات العلوية -->
-    <nav class="navbar" style="display: flex;" dir="ltr">
+    <nav class="navbar" dir="ltr">
       <div class="nav-controls">
         <button id="btn-random" onclick="playRandomGame()">
           <i class="fa-solid fa-dice"></i> <span>Lucky Play</span>
@@ -114,7 +105,7 @@
       <i class="fa-solid fa-house active" id="house"></i>
       <i class="fa-solid fa-xmark" id="xmark2"></i>
     </div>
-    
+
     <div class="filter-tabs">
       <div class="filter-tab active" data-filter="all">Main</div>
       <div class="filter-tab" data-filter="new">New</div>
@@ -129,7 +120,25 @@
     </div>
   </section>
 
-  <!-- نافذة اختيار اللغة المنبثقة -->
+  <!-- الواجهة الافتتاحية -->
+  <section class="home-hero" aria-labelledby="home-hero-title">
+    <div class="hero-copy">
+      <span class="hero-kicker"><i class="fa-solid fa-sparkles"></i> FO.Games Arcade</span>
+      <h1 id="home-hero-title">Play something great today</h1>
+      <p>Discover quick, fun and free games picked for every mood. No downloads. Just press play.</p>
+      <div class="hero-actions">
+        <button class="hero-primary" onclick="playRandomGame()"><i class="fa-solid fa-dice"></i> Surprise me</button>
+        <span class="hero-note"><i class="fa-solid fa-bolt"></i> Instant play in your browser</span>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="Platform highlights">
+      <div><strong>3K+</strong><span>Games to explore</span></div>
+      <div><strong>Free</strong><span>No registration</span></div>
+      <div><strong>Any device</strong><span>Play anywhere</span></div>
+    </div>
+  </section>
+
+  <!-- نافذة اختيار اللغة -->
   <div class="generic-modal" id="translateModal">
     <div class="modal-content text-center max-w-translate">
       <h3><i class="fa-solid fa-language"></i> Select Translation Language</h3>
@@ -148,7 +157,7 @@
     </div>
   </div>
 
-  <!-- نافذة رمز الاستجابة السريعة (QR) للمنصة -->
+  <!-- نافذة رمز QR للمنصة -->
   <div id="main-qr-modal" class="generic-modal">
     <div class="modal-content text-center">
       <h3>Platform QR Code</h3>
@@ -160,8 +169,12 @@
     </div>
   </div>
 
-  <!-- شريط الألعاب المميزة المتحرك (Slider) -->
+  <!-- شريط الألعاب المميزة -->
   <div class="featured-slider">
+    <div class="content-section-heading">
+      <div><span>Hand-picked for you</span><h2>Featured games</h2></div>
+      <i class="fa-solid fa-arrow-left-long" aria-hidden="true"></i>
+    </div>
     <div class="slider-track" id="featured-slider-container"></div>
   </div>
 
@@ -198,6 +211,10 @@
   </div>
 
   <!-- شبكة عرض الألعاب الرئيسية -->
+  <div class="games-section-heading">
+    <div><span>Browse the collection</span><h2>All games</h2></div>
+    <span id="games-result-label">Fresh picks for you</span>
+  </div>
   <main class="games-grid" id="games-holder">
     <div id="loading-trigger">
       <i class="fa-solid fa-circle-notch fa-spin"></i>
@@ -205,7 +222,7 @@
     </div>
   </main>
 
-  <!-- نافذة عرض وتشغيل اللعبة المنبثقة (Modal) -->
+  <!-- نافذة تشغيل اللعبة -->
   <div class="game-modal" id="gameModal" style="display: none">
     <div class="modal-top">
       <h3 id="m-title">Game Title</h3>
@@ -227,8 +244,7 @@
         </button>
       </div>
     </div>
-    
-    <!-- حاوية QR الخاصة باللعبة -->
+
     <div id="qr-container" style="display: none">
       <div id="qrcode"></div>
       <p class="qr-text">Scan QR code to play on mobile</p>
@@ -238,8 +254,18 @@
       <div class="iframe-space" id="iframe-container">
         <iframe id="gameIframe" src="" allowfullscreen allow="fullscreen; autoplay" loading="eager"></iframe>
       </div>
-      
-      <!-- الشريط الجانبي لتفاصيل اللعبة -->
+
+      <section class="similar-games-section" aria-labelledby="similar-games-title">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> Recommended for you</span>
+            <h4 id="similar-games-title">Similar Games</h4>
+          </div>
+          <span id="similar-games-count" class="similar-games-count"></span>
+        </div>
+        <div id="similar-games-list" class="similar-games-list"></div>
+      </section>
+
       <div class="details-sidebar">
         <div>
           <h4>About Game</h4>
@@ -269,7 +295,7 @@
     </div>
   </div>
 
-  <!-- نافذة معلومات التذييل (Footer Modals) -->
+  <!-- نافذة معلومات التذييل -->
   <div class="generic-modal" id="infoModal" style="display: none">
     <div class="modal-content">
       <h3 id="info-modal-title"></h3>
@@ -280,7 +306,7 @@
     </div>
   </div>
 
-  <!-- تذييل الصفحة (Footer) -->
+  <!-- تذييل الصفحة -->
   <footer>
     <div class="footer-links">
       <a href="#" onclick="openFooterInfo('about'); return false;">About Us</a>
@@ -290,7 +316,7 @@
     <p>© 2026 FO.Games - All Rights Reserved</p>
   </footer>
 
-  <!-- نظام التعليمات التفاعلي للزائر الجديد (Interactive Tour Guide Overlay) -->
+  <!-- نظام التعليمات التفاعلي -->
   <div id="tutorial-overlay" class="tutorial-overlay" style="display: none;">
     <div id="tutorial-backdrop-blur" class="tutorial-backdrop-blur"></div>
     <div id="tutorial-card" class="tutorial-card">
@@ -302,7 +328,7 @@
         <p id="tutorial-text">Let's take a quick tour to show you around the platform features.</p>
       </div>
       <div class="tutorial-footer">
-        <span id="tutorial-step-counter">1 / 15</span>
+        <span id="tutorial-step-counter" aria-live="polite">1 / 14</span>
         <div class="tutorial-buttons">
           <button id="tutorial-prev" onclick="prevTutorialStep()"><i class="fa-solid fa-arrow-left"></i> السابق | Prev</button>
           <button id="tutorial-next" onclick="nextTutorialStep()">التالي | Next <i class="fa-solid fa-arrow-right"></i></button>
@@ -312,12 +338,11 @@
     </div>
   </div>
 
-  <!-- زر التلميح لإعادة تشغيل التعليمات في أي وقت -->
   <button id="btn-tutorial-hint" class="tutorial-hint-btn" onclick="startTutorial()" title="Show Guide">
     <i class="fa-solid fa-circle-question"></i> <span>Guide</span>
   </button>
 
-  <!-- إعدادات ترجمة جوجل البرمجية -->
+  <!-- ترجمة جوجل -->
   <script type="text/javascript">
     function googleTranslateElementInit() {
       new google.translate.TranslateElement(
@@ -327,13 +352,12 @@
           autoDisplay: false,
           layout: 0,
         },
-        "google_translate_element",
+        "google_translate_element"
       );
     }
   </script>
   <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-   
-  <!-- ملف الجافاسكريبت الرئيسي -->
+
   <script src="script.js?v=2.0.1"></script>
 </body>
 

@@ -1,56 +1,47 @@
-const CACHE_NAME = 'fogames-v3';
-
-const ASSETS = [
+const CACHE_NAME = 'fogames-v4';
+const PRECACHE = [
   './',
   './index.html',
   './style.css',
-  './app.js',
+  './script.js',
+  './games.json',
+  './new.json',
   './manifest.json'
 ];
 
-// Install new version
-self.addEventListener('install', (event) => {
+self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(ASSETS);
-    })
-  );
-
-  // Activate the new Service Worker immediately
-  self.skipWaiting();
-});
-
-// Remove old caches
-self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((cacheNames) => {
-      return Promise.all(
-        cacheNames
-          .filter((name) => name !== CACHE_NAME)
-          .map((name) => caches.delete(name))
-      );
-    }).then(() => self.clients.claim())
+    caches.open(CACHE_NAME)
+      .then(cache => cache.addAll(PRECACHE))
+      .then(() => self.skipWaiting())
   );
 });
 
-// Network first
-self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
+self.addEventListener('activate', event => {
+  event.waitUntil(
+    caches.keys()
+      .then(names => Promise.all(names.filter(name => name !== CACHE_NAME).map(name => caches.delete(name))))
+      .then(() => self.clients.claim())
+  );
+});
+
+function isSameOrigin(request) {
+  return new URL(request.url).origin === self.location.origin;
+}
+
+function updateCache(request, response) {
+  if (!response || !response.ok || !isSameOrigin(request)) return response;
+  const copy = response.clone();
+  caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
+  return response;
+}
+
+self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET' || !isSameOrigin(event.request)) return;
 
   event.respondWith(
-    fetch(event.request)
-      .then((response) => {
-        // Save the newest successful response
-        const responseClone = response.clone();
-
-        caches.open(CACHE_NAME).then((cache) => {
-          cache.put(event.request, responseClone);
-        });
-
-        return response;
-      })
-      .catch(() => {
-        return caches.match(event.request);
-      })
+    fetch(event.request, { cache: 'no-store' })
+      .then(response => updateCache(event.request, response))
+      .catch(() => caches.match(event.request).then(cached => cached || Response.error()))
   );
 });

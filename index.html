@@ -45,8 +45,7 @@
     }
   </script>
 
-  <!-- QR Code Library & Main Stylesheet -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <!-- Main Stylesheet; QR Code is loaded only when the user requests it. -->
   <link rel="stylesheet" href="style.css?v=2.0.1" />
 </head>
 
@@ -356,9 +355,9 @@
       );
     }
   </script>
-  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script defer type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
-  <script src="script.js?v=2.0.1"></script>
+  <script defer src="script.js?v=2.0.1"></script>
 </body>
 
 </html>

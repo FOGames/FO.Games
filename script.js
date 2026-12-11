@@ -2,7 +2,9 @@
    1. Global State
    ================================================== */
 let rawGames = [];
-let filteredGames = [];
+let gamesById = new Map();
+let genreIndex = new Map();
+let filteredGameIds = [];
 let displayedCount = 0;
 const step = 24;
 let activeGenre = 'all';
@@ -13,67 +15,138 @@ let isKidsMode = false;
 let bannerKiller;
 let pwaPrompt = null;
 let isLoading = false;
+let batchObserver = null;
+let detailsLoadPromise = null;
+let detailsLoaded = false;
+let detailsById = new Map();
+let qrLoadPromise = null;
 
-/* ==================================================
-   2. Data Loading & Preparation
-   ================================================== */
-function loadGamesData() {
-  if (activeFilter === 'favorites' || activeFilter === 'played') {
-    Promise.all([
-      fetch('games.json?v=' + Date.now()).then(res => res.json()),
-      fetch('new.json?v=' + Date.now()).then(res => res.json())
-    ])
-      .then(([oldData, newData]) => {
-        const combinedHits = [
-          ...(oldData.segments[0]?.hits || []),
-          ...(newData.segments[0]?.hits || [])
-        ];
-        const uniqueHitsMap = new Map();
-        combinedHits.forEach(game => {
-          if (!uniqueHitsMap.has(game.id)) uniqueHitsMap.set(game.id, game);
-        });
-        processGamesData({ segments: [{ hits: Array.from(uniqueHitsMap.values()) }] });
+const INDEX_FILES = { all: 'games.json', new: 'new.json' };
+
+function normalizeIndexGame(game, isNew, index) {
+  const id = String(game.i ?? game.id);
+  const genres = Array.isArray(game.g ?? game.genres) ? (game.g ?? game.genres) : [];
+  const image = game.u ?? game.images?.[0] ?? '';
+  const mobileFlags = game.d ?? '';
+  return {
+    id,
+    title: game.t ?? game.title ?? 'Untitled game',
+    genres,
+    image,
+    mobileReady: mobileFlags,
+    horizontal: Boolean(game.o ?? game.screenOrientation?.horizontal),
+    searchText: `${game.t ?? game.title ?? ''} ${genres.join(' ')}`.toLowerCase(),
+    playCount: parseInt(localStorage.getItem(`plays_${id}`) || 0, 10),
+    isNew: Boolean(isNew || index < 5),
+    isDaily: index === (parseInt(new Date().toISOString().slice(0, 10).replace(/-/g, ''), 10) % 3115)
+  };
+}
+
+function rebuildIndexes(hits, isNew) {
+  rawGames = hits.map((game, index) => normalizeIndexGame(game, isNew, index));
+  gamesById = new Map(rawGames.map(game => [game.id, game]));
+  detailsById.forEach((details, id) => {
+    const indexed = gamesById.get(id);
+    if (indexed) Object.assign(indexed, details, { id, searchText: `${indexed.searchText} ${details.description || ''} ${(details.tags || []).join(' ')}`.toLowerCase() });
+  });
+  genreIndex = new Map();
+  rawGames.forEach(game => game.genres.forEach(genre => {
+    if (!genreIndex.has(genre)) genreIndex.set(genre, []);
+    genreIndex.get(genre).push(game.id);
+  }));
+}
+
+async function ensureDetailsLoaded() {
+  if (detailsLoaded) return;
+  if (!detailsLoadPromise) {
+    detailsLoadPromise = fetch('games-details.json')
+      .then(response => {
+        if (!response.ok) throw new Error('games-details.json not found');
+        return response.json();
       })
-      .catch(err => console.error('Error loading combined game files:', err));
-    return;
+      .then(payload => {
+        Object.entries(payload.games || {}).forEach(([id, details]) => {
+          detailsById.set(String(id), details);
+          const indexed = gamesById.get(String(id));
+          if (indexed) {
+            Object.assign(indexed, details, { id: String(id), searchText: `${indexed.searchText} ${details.description || ''} ${(details.tags || []).join(' ')}`.toLowerCase() });
+            gamesById.set(String(id), indexed);
+          }
+        });
+        detailsLoaded = true;
+      });
   }
+  return detailsLoadPromise;
+}
 
-  const targetFile = activeFilter === 'new' ? 'new.json' : 'games.json';
-  fetch(targetFile + '?v=' + Date.now())
-    .then(res => {
-      if (!res.ok) throw new Error(targetFile + ' not found');
-      return res.json();
+function getGameById(id) {
+  return gamesById.get(String(id));
+}
+
+function supportsDevice(game, device) {
+  const devices = Array.isArray(game.mobileReady)
+    ? game.mobileReady
+    : String(game.mobileReady || '').split('');
+  if (device === 'desktop') return devices.some(value => value === 'd' || /desktop/i.test(value));
+  return devices.some(value => value === 'm' || /android|ios|mobile/i.test(value));
+}
+
+function loadGamesData() {
+  const files = activeFilter === 'favorites' || activeFilter === 'played'
+    ? [INDEX_FILES.all, INDEX_FILES.new]
+    : [INDEX_FILES[activeFilter] || INDEX_FILES.all];
+
+  Promise.all(files.map(file => fetch(file).then(response => {
+    if (!response.ok) throw new Error(`${file} not found`);
+    return response.json();
+  })))
+    .then(payloads => {
+      const hits = payloads.flatMap(data => data.segments?.[0]?.hits || []);
+      const unique = new Map(hits.map(game => [String(game.i ?? game.id), game]));
+      rebuildIndexes(Array.from(unique.values()), activeFilter === 'new');
+      processGamesData();
     })
-    .then(processGamesData)
-    .catch(err => {
-      console.error('Failed to load games data:', err);
+    .catch(error => {
+      console.error('Failed to load game index:', error);
       const trigger = document.getElementById('loading-trigger');
-      if (trigger) {
-        trigger.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> Failed to load games. Check file paths.';
-      }
+      if (trigger) trigger.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> Failed to load games. Check file paths.';
     });
 }
 
-function processGamesData(data) {
-  const hits = data.segments[0]?.hits || [];
-  const todaySeed = new Date().toISOString().slice(0, 10).replace(/-/g, '');
-  const dailyIndex = parseInt(todaySeed, 10) % (hits.length || 1);
-
-  rawGames = hits.map((g, i) => ({
-    ...g,
-    playCount: parseInt(localStorage.getItem(`plays_${g.id}`) || 0, 10),
-    isNew: activeFilter === 'new' ? true : i < 5,
-    isDaily: i === dailyIndex
-  }));
-
+function processGamesData() {
   const trigger = document.getElementById('loading-trigger');
   if (trigger) trigger.style.display = 'none';
-
   buildGenresBar();
   applyFilters();
   buildFeaturedSlider();
   checkResumeBanner();
   checkUrlHash();
+}
+
+/* ==================================================
+   2. Deferred Detail and QR Loading
+   ================================================== */
+function loadQRCodeLibrary() {
+  if (window.QRCode) return Promise.resolve(window.QRCode);
+  if (!qrLoadPromise) {
+    qrLoadPromise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+      script.async = true;
+      script.onload = () => resolve(window.QRCode);
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+  }
+  return qrLoadPromise;
+}
+
+function requestSearchDetails() {
+  if (!searchQuery || detailsLoaded) return;
+  ensureDetailsLoaded().then(() => {
+    applyFilters();
+    renderSearchSuggestions(searchQuery);
+  }).catch(error => console.error('Failed to load searchable details:', error));
 }
 
 /* ==================================================
@@ -156,7 +229,7 @@ function buildFeaturedSlider() {
   const featured = rawGames.slice(0, 10);
   const fullList = [...featured, ...featured, ...featured];
   container.innerHTML = fullList
-    .map(g => `<div class="slide-card" onclick="openGameById('${g.id}')"><img src="${g.images[0]}" loading="lazy"><div class="slide-overlay"><h4>${g.title}</h4></div></div>`)
+    .map(g => `<div class="slide-card" onclick="openGameById('${g.id}')"><img src="${g.image}" loading="lazy"><div class="slide-overlay"><h4>${g.title}</h4></div></div>`)
     .join('');
   container.classList.add('rtl-marquee');
 }
@@ -213,12 +286,13 @@ function sharePlatform() {
   }
 }
 
-function toggleMainQRCode() {
+async function toggleMainQRCode() {
   const modal = document.getElementById('main-qr-modal');
   modal.style.display = modal.style.display === 'flex' ? 'none' : 'flex';
   if (modal.style.display === 'flex') {
+    await loadQRCodeLibrary();
     document.getElementById('main-qrcode').innerHTML = '';
-    new QRCode(document.getElementById('main-qrcode'), { text: window.location.href, width: 160, height: 160 });
+    new window.QRCode(document.getElementById('main-qrcode'), { text: window.location.href, width: 160, height: 160 });
   }
 }
 
@@ -259,27 +333,24 @@ function openFooterInfo(type) {
 function buildGenresBar() {
   const container = document.getElementById('genres-container');
   if (!container) return;
-  const allGenres = new Set();
-  rawGames.forEach(g => g.genres && g.genres.forEach(genre => allGenres.add(genre)));
+  const allGenres = Array.from(genreIndex.keys());
   let html = `<div class="genre-chip active" data-genre="all">Main</div>`;
-  allGenres.forEach(genre => {
-    html += `<div class="genre-chip" data-genre="${genre}">${genre}</div>`;
-  });
+  allGenres.forEach(genre => { html += `<div class="genre-chip" data-genre="${genre}">${genre}</div>`; });
   container.innerHTML = html;
-  container.querySelectorAll('.genre-chip').forEach(c => {
-    c.onclick = () => filterByGenre(c.dataset.genre);
+  container.querySelectorAll('.genre-chip').forEach(chip => {
+    chip.onclick = () => filterByGenre(chip.dataset.genre);
   });
 }
 
 function filterByGenre(genre) {
   activeGenre = genre;
-  document.querySelectorAll('.genre-chip').forEach(c => c.classList.toggle('active', c.dataset.genre === genre));
+  document.querySelectorAll('.genre-chip').forEach(chip => chip.classList.toggle('active', chip.dataset.genre === genre));
   applyFilters();
 }
 
 document.querySelectorAll('.filter-tab').forEach(tab => {
   tab.onclick = () => {
-    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.filter-tab').forEach(item => item.classList.remove('active'));
     tab.classList.add('active');
     activeFilter = tab.dataset.filter;
     loadGamesData();
@@ -288,32 +359,39 @@ document.querySelectorAll('.filter-tab').forEach(tab => {
 
 const searchInput = document.getElementById('search-input');
 const searchSuggestions = document.getElementById('search-suggestions');
+const gamesHolder = document.getElementById('games-holder');
 let activeSuggestionIndex = -1;
 
+if (gamesHolder) {
+  gamesHolder.addEventListener('click', event => {
+    const card = event.target.closest('.game-card');
+    if (card?.dataset.gameId) openGameById(card.dataset.gameId);
+  });
+}
+
 if (searchInput) {
-  searchInput.addEventListener('input', (e) => {
-    searchQuery = e.target.value.toLowerCase().trim();
+  searchInput.addEventListener('input', event => {
+    searchQuery = event.target.value.toLowerCase().trim();
     activeSuggestionIndex = -1;
     applyFilters();
-    renderSearchSuggestions(e.target.value);
+    renderSearchSuggestions(event.target.value);
+    requestSearchDetails();
   });
 
-  searchInput.addEventListener('keydown', (e) => {
+  searchInput.addEventListener('keydown', event => {
     const items = searchSuggestions?.querySelectorAll('.search-suggestion') || [];
-    if (e.key === 'ArrowDown' && items.length) {
-      e.preventDefault();
+    if (event.key === 'ArrowDown' && items.length) {
+      event.preventDefault();
       activeSuggestionIndex = Math.min(activeSuggestionIndex + 1, items.length - 1);
       updateActiveSuggestion(items);
-    } else if (e.key === 'ArrowUp' && items.length) {
-      e.preventDefault();
+    } else if (event.key === 'ArrowUp' && items.length) {
+      event.preventDefault();
       activeSuggestionIndex = Math.max(activeSuggestionIndex - 1, 0);
       updateActiveSuggestion(items);
-    } else if (e.key === 'Enter' && activeSuggestionIndex >= 0 && items[activeSuggestionIndex]) {
-      e.preventDefault();
+    } else if (event.key === 'Enter' && activeSuggestionIndex >= 0 && items[activeSuggestionIndex]) {
+      event.preventDefault();
       items[activeSuggestionIndex].click();
-    } else if (e.key === 'Escape') {
-      hideSearchSuggestions();
-    }
+    } else if (event.key === 'Escape') hideSearchSuggestions();
   });
 
   searchInput.addEventListener('focus', () => {
@@ -321,8 +399,8 @@ if (searchInput) {
   });
 }
 
-document.addEventListener('click', (e) => {
-  if (!e.target.closest('.search-box')) hideSearchSuggestions();
+document.addEventListener('click', event => {
+  if (!event.target.closest('.search-box')) hideSearchSuggestions();
 });
 
 function updateActiveSuggestion(items) {
@@ -343,9 +421,8 @@ function renderSearchSuggestions(value) {
 
   const suggestions = rawGames
     .map(game => {
-      const haystack = [game.title, ...(game.genres || []), ...(game.tags || [])].join(' ').toLowerCase();
       const titleMatch = game.title.toLowerCase().startsWith(query) ? 3 : 0;
-      const includesMatch = haystack.includes(query) ? 1 : 0;
+      const includesMatch = game.searchText.includes(query) ? 1 : 0;
       return { game, score: titleMatch + includesMatch };
     })
     .filter(item => item.score > 0)
@@ -358,93 +435,102 @@ function renderSearchSuggestions(value) {
     button.type = 'button';
     button.className = 'search-suggestion';
     button.setAttribute('role', 'option');
-    button.innerHTML = `<img src="${game.images?.[1] || game.images?.[0] || ''}" alt="" loading="lazy"><span><strong></strong><small>${(game.genres || []).slice(0, 2).join(' · ') || 'Online game'}</small></span>`;
+    button.innerHTML = `<img src="${game.image}" alt="" loading="lazy"><span><strong></strong><small>${game.genres.slice(0, 2).join(' · ') || 'Online game'}</small></span>`;
     button.querySelector('strong').textContent = game.title;
     button.addEventListener('click', () => {
       searchInput.value = game.title;
       searchQuery = game.title.toLowerCase();
       applyFilters();
       hideSearchSuggestions();
-      openGame(game);
+      openGameById(game.id);
     });
     searchSuggestions.appendChild(button);
   });
   searchSuggestions.classList.toggle('visible', suggestions.length > 0);
 }
 
+function candidateIdsForActiveGenre() {
+  if (activeGenre === 'all') return rawGames.map(game => game.id);
+  return genreIndex.get(activeGenre) || [];
+}
+
 function applyFilters() {
-  filteredGames = rawGames.filter(game => {
-    const matchesGenre = activeGenre === 'all' || (game.genres && game.genres.includes(activeGenre));
-    const matchesSearch =
-      game.title.toLowerCase().includes(searchQuery) ||
-      (game.description && game.description.toLowerCase().includes(searchQuery));
-    if (isKidsMode && game.genres && (game.genres.includes('action') || game.genres.includes('shooting') || game.genres.includes('horror'))) {
-      return false;
-    }
-
-    let matchesFilter = true;
-    if (activeFilter === 'new') matchesFilter = game.isNew;
-    if (activeFilter === 'played') matchesFilter = game.playCount > 0;
-    if (activeFilter === 'favorites') matchesFilter = isFavorite(game.id);
-    if (activeFilter === 'desktop') matchesFilter = game.mobileReady?.includes('For Desktop');
-    if (activeFilter === 'mobile') matchesFilter = game.mobileReady?.includes('For Android') || game.mobileReady?.includes('For IOS');
-
-    return matchesGenre && matchesSearch && matchesFilter;
+  const ids = candidateIdsForActiveGenre();
+  filteredGameIds = [];
+  ids.forEach(id => {
+    const game = getGameById(id);
+    if (!game) return;
+    const matchesSearch = !searchQuery || game.searchText.includes(searchQuery);
+    const unsafeForKids = isKidsMode && ['action', 'shooting', 'horror'].some(genre => game.genres.includes(genre));
+    const played = game.playCount > 0;
+    const matchesFilter = activeFilter === 'new' ? game.isNew
+      : activeFilter === 'played' ? played
+      : activeFilter === 'favorites' ? isFavorite(game.id)
+      : activeFilter === 'desktop' ? supportsDevice(game, 'desktop')
+      : activeFilter === 'mobile' ? supportsDevice(game, 'mobile')
+      : true;
+    if (matchesSearch && !unsafeForKids && matchesFilter) filteredGameIds.push(game.id);
   });
 
   const resultLabel = document.getElementById('games-result-label');
-  if (resultLabel) {
-    resultLabel.textContent = searchQuery
-      ? `${filteredGames.length} results for “${searchQuery}”`
-      : `${filteredGames.length.toLocaleString()} games available`;
-  }
+  if (resultLabel) resultLabel.textContent = searchQuery
+    ? `${filteredGameIds.length} results for “${searchQuery}”`
+    : `${filteredGameIds.length.toLocaleString()} games available`;
 
   displayedCount = 0;
-  const holder = document.getElementById('games-holder');
-  if (holder) {
-    holder.innerHTML = '<div id="loading-trigger"><i class="fa-solid fa-circle-notch fa-spin"></i> <span>Loading games...</span></div>';
+  if (gamesHolder) {
+    gamesHolder.innerHTML = '<div id="loading-trigger"><i class="fa-solid fa-circle-notch fa-spin"></i> <span>Loading games...</span></div>';
+    document.getElementById('loading-trigger').style.display = '';
   }
   isLoading = false;
   renderBatch();
+  observeLoadingTrigger();
+}
+
+function observeLoadingTrigger() {
+  const trigger = document.getElementById('loading-trigger');
+  if (!trigger || !('IntersectionObserver' in window)) return;
+  if (!batchObserver) batchObserver = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) renderBatch();
+  }, { rootMargin: '200px 0px' });
+  batchObserver.disconnect();
+  batchObserver.observe(trigger);
 }
 
 function handleScroll() {
   const trigger = document.getElementById('loading-trigger');
-  if (!trigger || isLoading) return;
-  if (trigger.getBoundingClientRect().top <= window.innerHeight + 200) {
-    renderBatch();
-  }
+  if (!trigger || isLoading || ('IntersectionObserver' in window && batchObserver)) return;
+  if (trigger.getBoundingClientRect().top <= window.innerHeight + 200) renderBatch();
 }
 
 function renderBatch() {
   if (isLoading) return;
   isLoading = true;
-
   const grid = document.getElementById('games-holder');
   const trigger = document.getElementById('loading-trigger');
-  if (!grid || !trigger) return;
+  if (!grid || !trigger) { isLoading = false; return; }
 
-  if (filteredGames.length === 0) {
+  if (filteredGameIds.length === 0) {
     trigger.innerHTML = '<i class="fa-solid fa-face-frown"></i> <span>No games found matching criteria</span>';
     isLoading = false;
     return;
   }
 
-  const nextBatch = filteredGames.slice(displayedCount, displayedCount + step);
-  nextBatch.forEach(game => {
+  const nextBatch = filteredGameIds.slice(displayedCount, displayedCount + step);
+  const fragment = document.createDocumentFragment();
+  nextBatch.forEach(id => {
+    const game = getGameById(id);
     const card = document.createElement('div');
     card.className = 'game-card';
-    card.innerHTML = `<div class="media-holder"><img class="game-img" src="${game.images[0]}" alt="${game.title}" loading="lazy"><div class="card-badges">${game.isDaily ? `<span class="badge daily-badge"><i class="fa-solid fa-star"></i> Daily Challenge</span>` : ''}<span class="badge"><i class="fa-solid ${game.screenOrientation?.horizontal ? 'fa-square-caret-right' : 'fa-mobile-screen-button'}"></i></span></div></div><div class="game-meta"><div class="game-title">${game.title}</div></div>`;
-    card.onclick = () => openGame(game);
-    grid.insertBefore(card, trigger);
+    card.dataset.gameId = game.id;
+    card.innerHTML = `<div class="media-holder"><img class="game-img" src="${game.image}" alt="${game.title}" loading="lazy"><div class="card-badges">${game.isDaily ? `<span class="badge daily-badge"><i class="fa-solid fa-star"></i> Daily Challenge</span>` : ''}<span class="badge"><i class="fa-solid ${game.horizontal ? 'fa-square-caret-right' : 'fa-mobile-screen-button'}"></i></span></div></div><div class="game-meta"><div class="game-title">${game.title}</div></div>`;
+    fragment.appendChild(card);
   });
-
-  displayedCount += step;
-  if (displayedCount >= filteredGames.length) {
-    trigger.innerHTML = '<i class="fa-solid fa-check"></i> <span>All games loaded</span>';
-  }
-
-  setTimeout(() => { isLoading = false; }, 300);
+  grid.insertBefore(fragment, trigger);
+  displayedCount += nextBatch.length;
+  if (displayedCount >= filteredGameIds.length) trigger.innerHTML = '<i class="fa-solid fa-check"></i> <span>All games loaded</span>';
+  isLoading = false;
+  observeLoadingTrigger();
 }
 
 /* ==================================================
@@ -453,7 +539,7 @@ function renderBatch() {
 function checkResumeBanner() {
   const lastId = localStorage.getItem('last_played_game');
   if (!lastId) return;
-  const game = rawGames.find(g => g.id === lastId);
+  const game = getGameById(lastId);
   if (game) {
     document.getElementById('resume-title').innerText = game.title;
     document.getElementById('resume-banner').style.display = 'flex';
@@ -468,7 +554,7 @@ function resumeLastGame() {
 function checkUrlHash() {
   if (window.location.hash.includes('#game=')) {
     const id = window.location.hash.split('#game=')[1];
-    const game = rawGames.find(g => g.id === id);
+    const game = getGameById(id);
     if (game) {
       openGame(game, false);
     } else {
@@ -487,13 +573,21 @@ function close404() {
 }
 
 function openGameById(id) {
-  const g = rawGames.find(x => x.id === id);
+  const g = getGameById(id);
   if (g) openGame(g);
 }
 
-function openGame(game, setHash = true) {
+async function openGame(game, setHash = true) {
+  const indexedGame = getGameById(game.id) || game;
+  try {
+    await ensureDetailsLoaded();
+  } catch (error) {
+    console.error('Failed to load game details:', error);
+    return;
+  }
+  game = getGameById(indexedGame.id) || indexedGame;
   currentGame = game;
-  game.playCount++;
+  game.playCount = (game.playCount || 0) + 1;
   localStorage.setItem(`plays_${game.id}`, game.playCount);
   localStorage.setItem('last_played_game', game.id);
   checkResumeBanner();
@@ -509,17 +603,14 @@ function openGame(game, setHash = true) {
   document.getElementById('m-devices').innerText = game.mobileReady ? game.mobileReady.join(', ') : 'All Devices';
 
   updateFavModalBtn();
-
   const tagsBox = document.getElementById('m-tags');
   tagsBox.innerHTML = '';
-  if (game.tags) {
-    game.tags.forEach(t => {
-      const el = document.createElement('span');
-      el.className = 'tag-item';
-      el.innerText = t;
-      tagsBox.appendChild(el);
-    });
-  }
+  (game.tags || []).forEach(tag => {
+    const element = document.createElement('span');
+    element.className = 'tag-item';
+    element.innerText = tag;
+    tagsBox.appendChild(element);
+  });
 
   renderSimilarGames(game);
   document.getElementById('gameModal').style.display = 'flex';
@@ -532,11 +623,12 @@ function getSimilarGames(game, limit = 8) {
   return rawGames
     .filter(candidate => candidate.id !== game.id)
     .map(candidate => {
-      const candidateTerms = new Set([...(candidate.genres || []), ...(candidate.tags || [])]);
+      const candidateFull = getGameById(candidate.id) || candidate;
+      const candidateTerms = new Set([...(candidateFull.genres || []), ...(candidateFull.tags || [])]);
+      const sameOrientation = Boolean(candidateFull.screenOrientation?.horizontal) === Boolean(game.screenOrientation?.horizontal) ? 0.4 : 0;
+      const deviceMatch = (candidateFull.mobileReady || []).some(device => (game.mobileReady || []).includes(device)) ? 0.25 : 0;
       const overlap = [...gameGenres].filter(term => candidateTerms.has(term)).length;
-      const sameOrientation = Boolean(candidate.screenOrientation?.horizontal) === Boolean(game.screenOrientation?.horizontal) ? 0.4 : 0;
-      const deviceMatch = (candidate.mobileReady || []).some(device => (game.mobileReady || []).includes(device)) ? 0.25 : 0;
-      return { candidate, score: overlap * 3 + sameOrientation + deviceMatch };
+      return { candidate: candidateFull, score: overlap * 3 + sameOrientation + deviceMatch };
     })
     .sort((a, b) => b.score - a.score || (b.candidate.playCount || 0) - (a.candidate.playCount || 0))
     .slice(0, limit)
@@ -555,7 +647,7 @@ function renderSimilarGames(game) {
     const card = document.createElement('button');
     card.type = 'button';
     card.className = 'similar-game-card';
-    card.innerHTML = `<img src="${similar.images?.[0] || ''}" alt="" loading="lazy"><span class="similar-game-info"><strong></strong><small>${(similar.genres || []).slice(0, 2).join(' · ') || 'More games'}</small></span><i class="fa-solid fa-play"></i>`;
+    card.innerHTML = `<img src="${similar.images?.[0] || similar.image || ''}" alt="" loading="lazy"><span class="similar-game-info"><strong></strong><small>${(similar.genres || []).slice(0, 2).join(' · ') || 'More games'}</small></span><i class="fa-solid fa-play"></i>`;
     card.querySelector('strong').textContent = similar.title;
     card.addEventListener('click', () => openGame(similar));
     container.appendChild(card);
@@ -607,16 +699,17 @@ function shareCurrentGame() {
   }
 }
 
-function toggleGameQRCode() {
+async function toggleGameQRCode() {
   const container = document.getElementById('qr-container');
   if (container.style.display === 'block') {
     container.style.display = 'none';
-  } else {
-    container.style.display = 'block';
-    document.getElementById('qrcode').innerHTML = '';
-    const url = `${window.location.href.split('#')[0]}#game=${currentGame.id}`;
-    new QRCode(document.getElementById('qrcode'), { text: url, width: 128, height: 128 });
+    return;
   }
+  container.style.display = 'block';
+  await loadQRCodeLibrary();
+  document.getElementById('qrcode').innerHTML = '';
+  const url = `${window.location.href.split('#')[0]}#game=${currentGame.id}`;
+  new window.QRCode(document.getElementById('qrcode'), { text: url, width: 128, height: 128 });
 }
 
 function isFavorite(id) {

@@ -24,26 +24,71 @@ let qrLoadPromise = null;
 const INDEX_FILES = { all: 'games.json', new: 'new.json' };
 
 function normalizeIndexGame(game, isNew, index) {
-  const id = String(game.i ?? game.id);
-  const genres = Array.isArray(game.g ?? game.genres) ? (game.g ?? game.genres) : [];
-  const image = game.u ?? game.images?.[0] ?? '';
-  const mobileFlags = game.d ?? '';
+  const idValue = game?.i ?? game?.id;
+  const id = idValue == null ? '' : String(idValue).trim();
+  const genres = Array.isArray(game?.g ?? game?.genres) ? (game.g ?? game.genres) : [];
+  const image = game?.u ?? game?.images?.[0] ?? '';
+  const rawMobileFlags = game?.d ?? game?.mobileReady ?? [];
+  const mobileFlags = Array.isArray(rawMobileFlags)
+    ? rawMobileFlags
+    : typeof rawMobileFlags === 'string'
+      ? (rawMobileFlags.includes(',') ? rawMobileFlags.split(',').map(value => value.trim()).filter(Boolean) : rawMobileFlags.length <= 3 ? rawMobileFlags.split('') : [rawMobileFlags])
+      : [];
+  const title = game?.t ?? game?.title ?? 'Untitled game';
+  const launchUrl = getLaunchUrl(game);
+  if (!id || !launchUrl) {
+    console.warn('[FO.Games][feed] Invalid game record skipped', {
+      index,
+      id: id || null,
+      slug: game?.slug || null,
+      title: game?.title || game?.t || null,
+      hasGameURL: Boolean(game?.gameURL),
+      hasEmbed: Boolean(game?.embed)
+    });
+    return null;
+  }
   return {
     id,
-    title: game.t ?? game.title ?? 'Untitled game',
+    slug: game.slug ?? game.s ?? '',
+    title,
     genres,
     image,
     mobileReady: mobileFlags,
     horizontal: Boolean(game.o ?? game.screenOrientation?.horizontal),
-    searchText: `${game.t ?? game.title ?? ''} ${genres.join(' ')}`.toLowerCase(),
+    gameURL: launchUrl,
+    searchText: `${title} ${genres.join(' ')}`.toLowerCase(),
     playCount: parseInt(localStorage.getItem(`plays_${id}`) || 0, 10),
     isNew: Boolean(isNew || index < 5),
     isDaily: index === (parseInt(new Date().toISOString().slice(0, 10).replace(/-/g, ''), 10) % 3115)
   };
 }
 
+function getLaunchUrl(game) {
+  const direct = game?.gameURL ?? game?.url ?? game?.launchUrl;
+  if (typeof direct === 'string' && direct.trim()) return direct.trim();
+  if (typeof game?.embed === 'string') {
+    const match = game.embed.match(/<iframe\b[^>]*\bsrc=["']([^"']+)["']/i);
+    if (match?.[1]) return match[1].trim();
+  }
+  return '';
+}
+
+function validateLaunchUrl(url, game) {
+  try {
+    const parsed = new URL(url, window.location.href);
+    if (parsed.protocol !== 'https:') {
+      console.error('[FO.Games][launch] Blocked non-HTTPS game URL', { id: game?.id, slug: game?.slug, url });
+      return null;
+    }
+    return parsed.href;
+  } catch (error) {
+    console.error('[FO.Games][launch] Invalid game URL', { id: game?.id, slug: game?.slug, url, error });
+    return null;
+  }
+}
+
 function rebuildIndexes(hits, isNew) {
-  rawGames = hits.map((game, index) => normalizeIndexGame(game, isNew, index));
+  rawGames = hits.map((game, index) => normalizeIndexGame(game, isNew, index)).filter(Boolean);
   gamesById = new Map(rawGames.map(game => [game.id, game]));
   detailsById.forEach((details, id) => {
     const indexed = gamesById.get(id);
@@ -102,7 +147,22 @@ function loadGamesData() {
   })))
     .then(payloads => {
       const hits = payloads.flatMap(data => data.segments?.[0]?.hits || []);
-      const unique = new Map(hits.map(game => [String(game.i ?? game.id), game]));
+      const unique = new Map();
+      hits.forEach((game, index) => {
+        const id = game?.i ?? game?.id;
+        if (id == null || String(id).trim() === '') {
+          console.warn('[FO.Games][feed] Missing game id', { index, game });
+          return;
+        }
+        unique.set(String(id), game);
+      });
+      console.info('[FO.Games][feed] Loaded game records', {
+        files,
+        received: hits.length,
+        unique: unique.size,
+        compactSchema: hits.filter(game => game?.i != null || game?.t != null || game?.u != null).length,
+        fullSchema: hits.filter(game => game?.id != null || game?.gameURL != null || game?.images != null).length
+      });
       rebuildIndexes(Array.from(unique.values()), activeFilter === 'new');
       processGamesData();
     })
@@ -552,12 +612,15 @@ function resumeLastGame() {
 }
 
 function checkUrlHash() {
-  if (window.location.hash.includes('#game=')) {
-    const id = window.location.hash.split('#game=')[1];
+  const match = window.location.hash.match(/^#game=([^&]+)$/);
+  if (match) {
+    const id = decodeURIComponent(match[1]);
     const game = getGameById(id);
     if (game) {
+      console.info('[FO.Games][routing] Opening hash game', { id, slug: game.slug, title: game.title });
       openGame(game, false);
     } else {
+      console.warn('[FO.Games][routing] Hash game not found', { id, availableGames: gamesById.size });
       document.getElementById('page-404').style.display = 'block';
       document.getElementById('games-holder').style.display = 'none';
     }
@@ -579,13 +642,12 @@ function openGameById(id) {
 
 async function openGame(game, setHash = true) {
   const indexedGame = getGameById(game.id) || game;
-  try {
-    await ensureDetailsLoaded();
-  } catch (error) {
-    console.error('Failed to load game details:', error);
+  game = getGameById(indexedGame.id) || indexedGame;
+  const launchUrl = validateLaunchUrl(getLaunchUrl(game), game);
+  if (!launchUrl) {
+    console.error('[FO.Games][launch] No safe launch URL; modal not opened', { id: game.id, slug: game.slug, title: game.title });
     return;
   }
-  game = getGameById(indexedGame.id) || indexedGame;
   currentGame = game;
   game.playCount = (game.playCount || 0) + 1;
   localStorage.setItem(`plays_${game.id}`, game.playCount);
@@ -595,7 +657,11 @@ async function openGame(game, setHash = true) {
   if (setHash) window.location.hash = `#game=${game.id}`;
 
   document.getElementById('m-title').innerText = game.title;
-  document.getElementById('gameIframe').src = game.gameURL;
+  const iframe = document.getElementById('gameIframe');
+  iframe.onload = () => console.info('[FO.Games][iframe] load event', { id: game.id, slug: game.slug, url: launchUrl });
+  iframe.onerror = event => console.error('[FO.Games][iframe] load error', { id: game.id, slug: game.slug, url: launchUrl, event });
+  iframe.src = launchUrl;
+  console.info('[FO.Games][launch] iframe src assigned', { id: game.id, slug: game.slug, url: launchUrl, provider: new URL(launchUrl).hostname });
   document.getElementById('m-desc').innerText = game.description || '-';
   document.getElementById('m-howto').innerText = game.howToPlayText || '-';
   document.getElementById('m-orient').innerText = game.screenOrientation?.horizontal ? 'Landscape' : 'Portrait';
@@ -616,6 +682,12 @@ async function openGame(game, setHash = true) {
   document.getElementById('gameModal').style.display = 'flex';
   document.body.style.overflow = 'hidden';
   document.getElementById('qr-container').style.display = 'none';
+
+  // The index already contains launch and display data. Enrich metadata in the background
+  // instead of delaying the iframe, especially on mobile connections.
+  if (!detailsLoaded) {
+    ensureDetailsLoaded().catch(error => console.warn('[FO.Games][details] Background load failed', error));
+  }
 }
 
 function getSimilarGames(game, limit = 8) {

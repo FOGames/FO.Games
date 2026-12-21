@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fogames-v5';
+const CACHE_NAME = 'fogames-v6';
 const PRECACHE = [
   './',
   './index.html',

@@ -20,6 +20,7 @@ let detailsLoadPromise = null;
 let detailsLoaded = false;
 let detailsById = new Map();
 let qrLoadPromise = null;
+let translateLoadPromise = null;
 
 const INDEX_FILES = { all: 'games.json', new: 'new.json' };
 
@@ -261,7 +262,7 @@ function initPlatform() {
 
     const savedLang = localStorage.getItem('fo_lang');
     if (savedLang && savedLang !== 'ar') {
-      setTimeout(() => selectLanguage(savedLang), 1500);
+      setTimeout(() => loadGoogleTranslate().then(() => selectLanguage(savedLang)), 1500);
     }
 
     window.addEventListener('scroll', handleScroll);
@@ -294,8 +295,24 @@ function buildFeaturedSlider() {
   container.classList.add('rtl-marquee');
 }
 
+function loadGoogleTranslate() {
+  if (window.google?.translate) return Promise.resolve();
+  if (!translateLoadPromise) {
+    translateLoadPromise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      script.async = true;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+  }
+  return translateLoadPromise;
+}
+
 function openTranslateModal() {
   document.getElementById('translateModal').style.display = 'flex';
+  loadGoogleTranslate().catch(error => console.warn('Google Translate unavailable:', error));
 }
 
 function closeTranslateModal() {

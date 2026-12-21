@@ -14,8 +14,398 @@
   "segments": [
     {
       "title": "Specially for you",
-      "count": 3200,
+      "count": 3209,
       "hits": [
+        {
+          "id": "158868",
+          "slug": "water-block-number-merge",
+          "title": "Water Block: Number Merge",
+          "description": "Water Block: Number Merge is a fast-paced number merge puzzle game that blends classic 2048 mechanics with refreshing water block visuals and a race against the clock.\nCombine matching water blocks to build higher values and reach each level’s target score before the timer hits zero. With smooth water physics, easy-to-learn controls, and increasingly tricky board layouts, every stage tests your quick thinking and smart planning under pressure.",
+          "howToPlayText": "• Match Numbers: Slide, tap, or drop matching water blocks together to merge them into higher values.\n• Beat the Clock: Reach the target number or clear the level objective before time runs out.\n• Plan Ahead: Keep space open on the board to chain merges efficiently.",
+          "gameURL": "https://playgama.com/export/game/water-block-number-merge?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/water-block-number-merge",
+          "genres": [
+            "brain",
+            "logic",
+            "puzzle",
+            "merge",
+            "number"
+          ],
+          "tags": [
+            "hyper-casual-games",
+            "addictive-games",
+            "1-player-games",
+            "2d-games",
+            "mind-games",
+            "casual-games",
+            "water-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/preview/0ae21060a6e14cb6838a5060a6b5b8e8?width=448",
+            "https://static.playgama.com/p-img/pg/icon/d5ac7a0169cd453782259412504278e1?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/water-block-number-merge?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "158730",
+          "slug": "sand-sort-truck-parking-puzzle",
+          "title": "Sand Sort: Truck Parking Puzzle",
+          "description": "One spot left on the road. Yellow sand is falling, but the yellow truck is boxed in. Which truck should you move first? In this color sorting puzzle, every truck you free changes the picture. Solve 100 parking puzzles and fill 13 albums with sand art. In the gallery, slide the gate to guide the falling sand, then tap to put every grain back in place.",
+          "howToPlayText": "Check the color of the sand just above the road. Tap or click a truck of that color with a clear exit in the direction of its arrow. It collects matching grains and leaves when full. Watch which color falls next and save a spot for it. Clear all the sand to win.",
+          "gameURL": "https://playgama.com/export/game/sand-sort-truck-parking-puzzle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/sand-sort-truck-parking-puzzle",
+          "genres": [
+            "puzzle",
+            "matching",
+            "logic"
+          ],
+          "tags": [
+            "casual-games",
+            "brain-training-games",
+            "mind-games",
+            "color-matching-games",
+            "challenge-games",
+            "1-player-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/sand-sort-truck-parking-puzzle/big_preview/91ac5a02e84943ba827fedd733dc5e97?width=448",
+            "https://static.playgama.com/p-img/pg/sand-sort-truck-parking-puzzle/icon/92d2840ceb714338856e4fc849894bfc?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "c5829657b0b8455393a691c60e967e5c",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU",
+            "tr-TR",
+            "es-ES",
+            "zh-CN"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/sand-sort-truck-parking-puzzle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "158471",
+          "slug": "school-legend-school-life-simulator",
+          "title": "School Legend: School Life Simulator",
+          "description": "A 3D school life simulator. You are the new kid: finish grade 11, get into university and become the school legend. Lessons happen right in 3D classrooms: answer at the blackboard, mix flasks in chemistry, race in PE and shoot hoops. Or skip class, prank the teachers and run from the vice principal: hide in a locker or escape through a window. Make friends with your desk mate, find the stash in the basement, buy hats and pets. Play as a boy or a girl.",
+          "howToPlayText": "Goal: finish grade 11 and get into university. Move up grade by grade and get gifts from your parents. Coolness grows from pranks, escapes and dares, all the way to Legend.\n\nPC: WASD to move, mouse to look, Shift to run, Space to jump, E for action, F to throw, 1-5 for pranks in your pocket, J for the diary, B for the shop, Tab for the phone, V for first-person view. In class, aim and click or press 1-4.\n\nPhone and tablet: left side of the screen to walk, right side to look, buttons to run, jump, act and throw. In class, tap the answer.\n\nWalk up to people and things with a prompt and press action. When the bell rings, get to class. Break the rules in front of adults and wanted stars appear: run and hide. Get caught and the principal takes your pranks and writes a remark in your diary. Lessons and tasks pay coins for hats, pets, gifts and upgrades.",
+          "gameURL": "https://playgama.com/export/game/school-legend-school-life-simulator?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/school-legend-school-life-simulator",
+          "genres": [
+            "simulation",
+            "kids",
+            "3d",
+            "educational"
+          ],
+          "tags": [
+            "mission-games",
+            "characters-games",
+            "life-simulation-games",
+            "stealth-games",
+            "1-player-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/preview/d63c9ae572d34de29bc8537b6b6efc62?width=448",
+            "https://static.playgama.com/p-img/pg/icon/16a6e9faebfa4c308001584db27f1649?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "313269b31ff7450c887346e4f14075c1",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/school-legend-school-life-simulator?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "158357",
+          "slug": "dont-burn-it",
+          "title": "Don't Burn it!",
+          "description": "The soup is boiling. The steak is smoking. And who left the pan on?! 🔥\n\nWelcome to Don't Burn It!, the co-op cooking game where every order is a race and every kitchen is out to get you. Sprint along moving belts, slide over ice, leap across gaps and dodge spinning bars, all without dropping dinner!\n\nStart with simple rice rolls on Sushi Street, then flip burgers on the beach, grill steaks over lava and bake cakes in a candy castle. Serve fast for bigger tips, catch the golden orders and fire up Chef Rush to double your coins.\n\n🍣 70 kitchens in 7 wild worlds, each with a big finale\n🍕 23 dishes, from onigiri to pizza and cupcakes\n👩‍🍳 Play solo with helpers or online with up to 4 chefs\n⬆️ Upgrade your chef, your helpers and your kitchen\n🎩 Unlock 12 chef classes, plus funny hats and outfits\n⭐ Collect 210 stars and open the treasure chests\n\nCan you keep your cool when the kitchen can't? Just don't burn it!",
+          "howToPlayText": "Computer\n\nWASD / arrow keys: move\nE or left click: grab / put down\nSpace: jump\nShift: dash\nF or right click: put out fires with the extinguisher\nR: Chef Rush\nH: hire a helper\n\nPhone and tablet\n\nLeft side of the screen: drag to move\nButtons on the right: grab, jump and dash\nSpray button: appears when you hold the extinguisher\nChef hat bar: tap it when it's full to start Chef Rush",
+          "gameURL": "https://playgama.com/export/game/dont-burn-it?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/dont-burn-it",
+          "genres": [
+            "arcade",
+            "simulation",
+            "multiplayer",
+            "management",
+            "cooking"
+          ],
+          "tags": [
+            "fast-paced-games",
+            "casual-games",
+            "addictive-games",
+            "obstacles-games",
+            "burger-games",
+            "time-management-games",
+            "collecting-games",
+            "challenge-games",
+            "agility-games",
+            "1-player-games",
+            "action-adventure"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/dont-burn-it/big_preview/a4761448d012486386606d718f116f3e?width=448",
+            "https://static.playgama.com/p-img/pg/dont-burn-it/icon/fc926e52081140db9474004b6bdbb0b4?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "e1056dc5eb154075950e715a91006a88",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/dont-burn-it?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "158340",
+          "slug": "asmr-diamond-sort",
+          "title": "ASMR Diamond Sort",
+          "description": "Create sparkling pictures from colorful gems in a relaxing puzzle! Move diamonds across the board, sort them by color, and find the right spot for every crystal. Step by step, the empty board turns into beautiful diamond art.\n\nEasy to learn but satisfying to master, each level challenges your attention and logic. Plan your moves, clear the right spaces, and place the gems correctly to complete the picture.\n\nEvery finished puzzle reveals a colorful artwork made of sparkling crystals. Relaxing gameplay, satisfying effects, and steady progress make every level enjoyable.\n\nIf you love diamond painting, diamond art, color sorting, jewel puzzles, and relaxing games, start sorting and complete every picture!",
+          "howToPlayText": "Your goal is to place all the colorful gems correctly and complete the diamond picture.\n\nMove the gems across the board and place each color in the matching spaces. Keep an eye on the available space and plan your moves carefully — a wrong move can block other gems.\n\nPlace every crystal in the right spot to complete the level and reveal the finished artwork.\n\nPC Controls:\nUse the mouse to interact with the gems.\n\nMobile Controls:\nTap the screen to interact with the gems.",
+          "gameURL": "https://playgama.com/export/game/asmr-diamond-sort?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/asmr-diamond-sort",
+          "genres": [
+            "puzzle",
+            "3d",
+            "matching",
+            "logic",
+            "color"
+          ],
+          "tags": [
+            "casual-games",
+            "relaxing-games",
+            "addictive-games",
+            "sorting-games",
+            "color-matching-games",
+            "asmr-games",
+            "1-player-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/asmr-diamond-sort/big_preview/59b8d9ff0c0c4d889bf19b2769ee81c4?width=448",
+            "https://static.playgama.com/p-img/pg/asmr-diamond-sort/icon/d13d6a2b420d40ef95c4152708b95631?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "14b6a3574b06449b8b3f1b2f301291f1",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "Yes",
+          "supportedLanguages": [
+            "en-US",
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "it-IT",
+            "ja-JP",
+            "ko-KR",
+            "pl-PL",
+            "pt-PT",
+            "ru-RU",
+            "tr-TR",
+            "uk-UA"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/asmr-diamond-sort?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "158316",
+          "slug": "hospital-anomalies-merge",
+          "title": "Hospital Anomalies Merge",
+          "description": "A dark hospital merge clicker. Tap characters on the lobby floor to earn coins, buy new staff in the shop and drag two identical characters together to unlock the next one: interns, nurses, surgeons, secret agents and creepy anomalies. Fill the Archive with 62 characters of different rarities, collect a daily reward calendar and offline income, then pick a squad of up to five and win automatic team battles for extra coins.",
+          "howToPlayText": "Tap characters on the field to earn coins; quick taps raise your income multiplier. Buy a character in the shop on the right and it appears in the lobby. Drag one character onto an identical one to merge them into a new, rarer character. Open the Archive to see every discovery. Press Attack, choose up to five characters and watch the automatic battle to earn a coin reward. Desktop: mouse. Mobile: tap and drag with a finger.",
+          "gameURL": "https://playgama.com/export/game/hospital-anomalies-merge?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/hospital-anomalies-merge",
+          "genres": [
+            "horror",
+            "clicker",
+            "hospital",
+            "merge",
+            "idle"
+          ],
+          "tags": [
+            "casual-games",
+            "addictive-games",
+            "collecting-games",
+            "1-player-games",
+            "incremental-games",
+            "single-player-horror"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/hospital-anomalies-merge/big_preview/791455cbf3cb43cf93a52cba356faec9?width=448",
+            "https://static.playgama.com/p-img/pg/hospital-anomalies-merge/icon/7ad4dea337d64c41a015481dcdcc0657?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/hospital-anomalies-merge?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
+          "id": "155251",
+          "slug": "rust-to-rush",
+          "title": "Rust to Rush",
+          "description": "Start with a rusty frame and rebuild your car in 24 steps. Weave through highway traffic, hit ramps and reach fuel stops before the tank runs dry. Earn coins for distance and stunts, upgrade your engine and fuel tank, and beat your longest run.",
+          "howToPlayText": "Press GO to start. The car accelerates automatically. Hold and drag with the mouse or your finger, or steer with A/D or the arrow keys. Press Space or tap the nitro button for a boost. Dodge traffic, use ramps and refuel along the way. Spend your coins in the garage between runs.",
+          "gameURL": "https://playgama.com/export/game/rust-to-rush?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/rust-to-rush",
+          "genres": [
+            "racing",
+            "arcade",
+            "3d",
+            "car",
+            "driving",
+            "runner"
+          ],
+          "tags": [
+            "fast-paced-games",
+            "customization-games",
+            "casual-games",
+            "dodge-games",
+            "addictive-games",
+            "endless-games",
+            "obstacles-games",
+            "jumping-games",
+            "speed-games",
+            "car-tuning-games",
+            "collecting-games",
+            "challenge-games",
+            "agility-games",
+            "1-player-games",
+            "traffic-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/preview/334b6ffd3db1463bb3e2cfcfdf89af3d?width=448",
+            "https://static.playgama.com/p-img/pg/icon/71a90df2d7b14ec0bfab25ea507ee0d7?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "d613b92744b649bcb80f80db572c190e",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/rust-to-rush?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
         {
           "id": "155243",
           "slug": "car-destruction-derby-arena",
@@ -25,29 +415,29 @@
           "gameURL": "https://playgama.com/export/game/car-destruction-derby-arena?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/car-destruction-derby-arena",
           "genres": [
+            "action",
+            "racing",
+            "simulation",
             "3d",
             "car",
             "multiplayer",
-            "driving",
-            "racing",
-            "simulation",
-            "action"
+            "driving"
           ],
           "tags": [
             "customization-games",
+            "destruction-games",
             "addictive-games",
+            "crash-games",
             "smash-games",
+            "competitive-games",
             "car-tuning-games",
             "car-crash-games",
-            "competitive-games",
-            "demolition-games",
             "1-player-games",
-            "crash-games",
-            "destruction-games"
+            "demolition-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/car-destruction-derby-arena/big_preview/fab11d1b5bdc47a197434c622d2b8167?width=448",
-            "https://static.playgama.com/p-img/pg/car-destruction-derby-arena/icon/068e7ed633f1440e851a41450e9fcbb7?width=448"
+            "https://static.playgama.com/p-img/pg/preview/f8dae8ca1efa49b09a6df14e6d457818?width=448",
+            "https://static.playgama.com/p-img/pg/icon/9671973ab5874b4e94e2b00eb5605c98?width=448"
           ],
           "videos": [
             {
@@ -90,24 +480,24 @@
           "gameURL": "https://playgama.com/export/game/rat-rush-sniper-3d?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/rat-rush-sniper-3d",
           "genres": [
-            "3d",
-            "sniper",
+            "action",
             "simulation",
+            "3d",
             "shooting",
-            "action"
+            "sniper"
           ],
           "tags": [
+            "mission-games",
             "bullet-games",
             "fast-paced-games",
+            "casual-games",
             "addictive-games",
-            "mission-games",
             "1-player-games",
-            "action-adventure",
-            "casual-games"
+            "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/rat-rush-sniper-3d/preview/b0f1ab35dc294a889a40c009178f75f7?width=448",
-            "https://static.playgama.com/p-img/pg/rat-rush-sniper-3d/icon/103c6f5fda394dfa82cd8a0e7518ccd5?width=448"
+            "https://static.playgama.com/p-img/pg/preview/6e1b75b794db40c1a476a32bca8a1b6b?width=448",
+            "https://static.playgama.com/p-img/pg/icon/f9dbe35039a047938b5b7cf7de6851f6?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -126,7 +516,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/rat-rush-sniper-3d?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -139,26 +529,26 @@
           "gameURL": "https://playgama.com/export/game/steal--grow?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/steal--grow",
           "genres": [
-            "3d",
-            "farm",
             "adventure",
             "simulation",
-            "obby"
+            "3d",
+            "obby",
+            "farm"
           ],
           "tags": [
-            "addictive-games",
-            "robbery-games",
             "mission-games",
+            "casual-games",
+            "addictive-games",
+            "webgl-games",
+            "robbery-games",
             "collecting-games",
             "1-player-games",
             "building-games",
-            "action-adventure",
-            "casual-games",
-            "webgl-games"
+            "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/steal-grow/big_preview/9691324e39d641c98395392a102a665b?width=448",
-            "https://static.playgama.com/p-img/pg/steal-grow/icon/8be30a4ddedd453c84098fde7e1dc92a?width=448"
+            "https://static.playgama.com/p-img/pg/preview/bc77d21c280a40ca8d662bf03ae77205?width=448",
+            "https://static.playgama.com/p-img/pg/icon/a1df14d03d014c2a8695f2a299031052?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -177,7 +567,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/steal--grow?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -190,20 +580,20 @@
           "gameURL": "https://playgama.com/export/game/frostbell-snow-plow-village?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/frostbell-snow-plow-village",
           "genres": [
+            "simulation",
             "3d",
             "management",
-            "simulation",
             "cozy"
           ],
           "tags": [
+            "casual-games",
+            "holiday-games",
             "addictive-games",
+            "time-management-games",
+            "digging-games",
             "collecting-games",
             "1-player-games",
-            "snow-games",
-            "holiday-games",
-            "casual-games",
-            "time-management-games",
-            "digging-games"
+            "snow-games"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/frostbell-snow-plow-village/big_preview/eb3abe2eeec447059e10d8e8aff4428f?width=448",
@@ -244,21 +634,21 @@
           "gameURL": "https://playgama.com/export/game/kitchen-crunch?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/kitchen-crunch",
           "genres": [
-            "restaurant",
-            "management",
-            "animals",
-            "cooking",
-            "matching",
             "puzzle",
-            "cozy"
+            "animals",
+            "management",
+            "cozy",
+            "matching",
+            "restaurant",
+            "cooking"
           ],
           "tags": [
-            "burger-games",
-            "1-player-games",
             "casual-games",
-            "time-management-games",
             "brain-training-games",
-            "shop-games"
+            "burger-games",
+            "shop-games",
+            "time-management-games",
+            "1-player-games"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/kitchen-crunch/big_preview/20e1f397de694460b1058bb6cef2276d?width=448",
@@ -293,25 +683,25 @@
           "gameURL": "https://playgama.com/export/game/obby-beach-buggy-race?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/obby-beach-buggy-race",
           "genres": [
-            "3d",
-            "platform",
-            "multiplayer",
-            "driving",
             "racing",
-            "obby"
+            "3d",
+            "multiplayer",
+            "platform",
+            "obby",
+            "driving"
           ],
           "tags": [
             "fast-paced-games",
             "customization-games",
-            "competitive-games",
-            "car-for-kids",
-            "jumping-games",
-            "1-player-games",
-            "67-obby",
-            "dodge-games",
             "casual-games",
+            "dodge-games",
             "obstacles-games",
-            "speed-games"
+            "competitive-games",
+            "jumping-games",
+            "speed-games",
+            "1-player-games",
+            "car-for-kids",
+            "67-obby"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/preview/4589027e7696468bb4fcca84aa6d3a5c?width=448",
@@ -352,18 +742,18 @@
           "gameURL": "https://playgama.com/export/game/queen-makeup?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/queen-makeup",
           "genres": [
+            "girls",
             "3d",
-            "fashion",
             "make-over",
-            "runner",
-            "girls"
+            "fashion",
+            "runner"
           ],
           "tags": [
             "customization-games",
+            "casual-games",
             "hyper-casual-games",
             "collecting-games",
             "1-player-games",
-            "casual-games",
             "beauty-games"
           ],
           "images": [
@@ -406,26 +796,26 @@
           "playgamaGameUrl": "https://playgama.com/game/jumper-jam",
           "genres": [
             "arcade",
-            "platform",
-            "skill"
+            "skill",
+            "platform"
           ],
           "tags": [
+            "reaction-games",
             "fast-paced-games",
+            "casual-games",
             "hyper-casual-games",
             "addictive-games",
-            "challenge-games",
-            "cute-games",
-            "pixel-games",
-            "collecting-games",
             "avoid-games",
+            "endless-games",
+            "obstacles-games",
+            "cute-games",
             "jumping-games",
+            "collecting-games",
+            "challenge-games",
+            "agility-games",
             "1-player-games",
             "simple-games",
-            "endless-games",
-            "casual-games",
-            "reaction-games",
-            "agility-games",
-            "obstacles-games"
+            "pixel-games"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/jumper-jam/big_preview/88a134b01eae4910bc2f3b15186ed9fd?width=448",
@@ -469,18 +859,18 @@
           "gameURL": "https://playgama.com/export/game/human-rocket-evolution?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/human-rocket-evolution",
           "genres": [
-            "3d",
+            "action",
             "arcade",
             "simulation",
-            "action"
+            "3d"
           ],
           "tags": [
+            "casual-games",
             "addictive-games",
+            "rocket-games",
             "1-player-games",
             "simple-games",
-            "action-adventure",
-            "rocket-games",
-            "casual-games"
+            "action-adventure"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/human-rocket-evolution/big_preview/98920633b5124250b5e199920a31710c?width=448",
@@ -513,6 +903,55 @@
           "embed": "<iframe src='https://playgama.com/export/game/human-rocket-evolution?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
         {
+          "id": "155097",
+          "slug": "moon-cleaning-simulator",
+          "title": "Moon Cleaning Simulator",
+          "description": "The Moon is a mess, and it's your job to clean it up! Explore the lunar surface, collect space debris, earn money, and upgrade your cleaning equipment. Turn a dusty wasteland into a spotless world in this satisfying 3D cleaning simulator!",
+          "howToPlayText": "Explore the Moon, collect debris, earn money, and upgrade your equipment to clean more efficiently. Keep improving your tools and clearing the lunar surface. On mobile, use the on-screen touch controls to move around and interact with the game.",
+          "gameURL": "https://playgama.com/export/game/moon-cleaning-simulator?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/moon-cleaning-simulator",
+          "genres": [
+            "simulation",
+            "3d",
+            "space",
+            "idle"
+          ],
+          "tags": [
+            "cleaning-games",
+            "customization-games",
+            "casual-games",
+            "relaxing-games",
+            "addictive-games",
+            "webgl-games",
+            "collecting-games",
+            "1-player-games"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/preview/64f1a408840343d994b845966f761541?width=448",
+            "https://static.playgama.com/p-img/pg/icon/90275fe6f57041efb92e3213f7e3cb66?width=448"
+          ],
+          "videos": [],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US",
+            "ru-RU"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/moon-cleaning-simulator?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
           "id": "155080",
           "slug": "sandrix-falling-sand-block",
           "title": "Sandrix: Falling Sand Block",
@@ -521,19 +960,19 @@
           "gameURL": "https://playgama.com/export/game/sandrix-falling-sand-block?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/sandrix-falling-sand-block",
           "genres": [
-            "blocks",
-            "logic",
+            "puzzle",
             "matching",
             "physics",
-            "puzzle"
+            "logic",
+            "blocks"
           ],
           "tags": [
-            "addictive-games",
-            "1-player-games",
-            "sorting-games",
             "casual-games",
+            "brain-training-games",
+            "addictive-games",
+            "sorting-games",
             "color-matching-games",
-            "brain-training-games"
+            "1-player-games"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/sandrix-falling-sand-block/big_preview/7e491e6cf66d48ddad89a4a0876c4bc6?width=448",
@@ -574,24 +1013,24 @@
           "gameURL": "https://playgama.com/export/game/seed-to-stall?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/seed-to-stall",
           "genres": [
-            "management",
-            "clicker",
-            "farm",
-            "idle",
             "simulation",
-            "cozy"
+            "clicker",
+            "management",
+            "cozy",
+            "farm",
+            "idle"
           ],
           "tags": [
-            "life-simulation-games",
-            "plant-games",
-            "swipe-games",
-            "collecting-games",
-            "1-player-games",
-            "incremental-games",
             "casual-games",
+            "life-simulation-games",
+            "shop-games",
             "time-management-games",
-            "resource-management-games",
-            "shop-games"
+            "collecting-games",
+            "plant-games",
+            "1-player-games",
+            "swipe-games",
+            "incremental-games",
+            "resource-management-games"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/seed-to-stall/big_preview/f1db7f009eed4ba5bd41d889084d1606?width=448",
@@ -645,19 +1084,19 @@
           "gameURL": "https://playgama.com/export/game/firedive-firefighter-simulator?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/firedive-firefighter-simulator",
           "genres": [
-            "3d",
+            "action",
             "simulation",
-            "firefighter",
-            "action"
+            "3d",
+            "firefighter"
           ],
           "tags": [
             "mission-games",
-            "fire-games",
-            "rescue-games",
-            "action-adventure",
             "casual-games",
             "brain-training-games",
-            "webgl-games"
+            "webgl-games",
+            "rescue-games",
+            "fire-games",
+            "action-adventure"
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/firedive-firefighter-simulator/big_preview/244ffbe81f024e8f97cc5ce4bff5eb50?width=448",
@@ -3417,6 +3856,58 @@
           "embed": "<iframe src='https://playgama.com/export/game/thief-master--steal-games?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
         {
+          "id": "148680",
+          "slug": "8-ball-pool",
+          "title": "8 Ball Pool",
+          "description": "8 Ball Clash: Billiards Classic is the super fun 8 ball pool game that is the most exciting and realistic billiards simulator in the world of Billiards. Play with your Facebook friends, and enjoy the modern arcade style 3D pool game with global players. You can play pool in multiplayer or PvP mode using different balls and table types\n\nEnjoy the real-time multiplayer game mode everybody’s talking about! Join us and challenge your friends to this ball game in PvP mode",
+          "howToPlayText": "Now slide your screen to aim the ball, drag down the power bar to strike, show off skills and concentration to dive into the pool ball game, you are the future billiards master in the world tournament.",
+          "gameURL": "https://playgama.com/export/game/8-ball-pool?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/8-ball-pool",
+          "genres": [
+            "sports",
+            "skill",
+            "3d",
+            "ball",
+            "pool"
+          ],
+          "tags": [
+            "competitive-games",
+            "1-player-games",
+            "billiards-games",
+            "8-ball-pool-games",
+            "2-player-sports"
+          ],
+          "images": [
+            "https://static.playgama.com/p-img/pg/8-ball-pool/big_preview/202c0d11cf4c43279b4c740b5dd888fc?width=448",
+            "https://static.playgama.com/p-img/pg/8-ball-pool/icon/96eb9778ecdf4d3da399b7587edcbf46?width=448"
+          ],
+          "videos": [
+            {
+              "playgama_id": "10b3a0c2b613405b950a508329dbb7ca",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
+          "mobileReady": [
+            "For Android",
+            "For IOS",
+            "For Desktop"
+          ],
+          "gender": [
+            "Male",
+            "Female"
+          ],
+          "inGamePurchases": "No",
+          "supportedLanguages": [
+            "en-US"
+          ],
+          "screenOrientation": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "embed": "<iframe src='https://playgama.com/export/game/8-ball-pool?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+        },
+        {
           "id": "148679",
           "slug": "bird-sort-color-jam",
           "title": "Bird Sort: Color Jam",
@@ -3716,8 +4207,8 @@
             "horde-survival-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/merge-arsenal-horde-rush/big_preview/f5449d1643f94421aad8810c29ab19db?width=448",
-            "https://static.playgama.com/p-img/pg/merge-arsenal-horde-rush/icon/42279272228f4a5e82e6b49d162b1523?width=448"
+            "https://static.playgama.com/p-img/pg/preview/5aa0ab84be8c4fd9acad7a287f5a6340?width=448",
+            "https://static.playgama.com/p-img/pg/icon/ea08561960554db2a18459cd745e5c63?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -5294,7 +5785,7 @@
           ],
           "images": [
             "https://static.playgama.com/p-img/pg/preview/1315f0c55af14031a469192e5af04060?width=448",
-            "https://static.playgama.com/p-img/pg/icon/92e08f5a476642f481ceca093990193f?width=448"
+            "https://static.playgama.com/p-img/pg/icon/6e82663444bf491eaabc34d84fcdf42b?width=448"
           ],
           "videos": [
             {
@@ -5616,8 +6107,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/f6831060c43e4691ab55875bd8893d4f?width=448",
-            "https://static.playgama.com/p-img/pg/icon/5bf1cd088569465c9492df5dee094e5d?width=448"
+            "https://static.playgama.com/p-img/pg/preview/e74a8471a3204fa6aaa739af51c2694c?width=448",
+            "https://static.playgama.com/p-img/pg/icon/b0500e6655094a90b0b365a385d4107f?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -8097,8 +8588,8 @@
             "fast-paced-action"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/slap-league/big_preview/9cb4d330e6b6479289a5992c87079b53?width=448",
-            "https://static.playgama.com/p-img/pg/slap-league/icon/e596c8ee5c5b4a63b35189f2fc246ff4?width=448"
+            "https://static.playgama.com/p-img/pg/preview/8c6bfcc649e84c5580e87e9287d0ce75?width=448",
+            "https://static.playgama.com/p-img/pg/icon/551cbf21537b43be8a58cae92cdbdd7d?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -8167,8 +8658,8 @@
             "open-world-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/grand-trade-miami-open-world-simulator/big_preview/c10f9473d4fe4872b3d32e9cbc4a743d?width=448",
-            "https://static.playgama.com/p-img/pg/grand-trade-miami-open-world-simulator/icon/e5bf51a421dc4942878415e4b247f948?width=448"
+            "https://static.playgama.com/p-img/pg/preview/e248a165e5fc46aeb55cbbe92c2ded72?width=448",
+            "https://static.playgama.com/p-img/pg/icon/24ac8f37f3cf4a2b87193f8467f04fb4?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -9069,8 +9560,8 @@
             "fish-aquarium-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/paper-aquarium-draw-your-own-fish/big_preview/36b1b949d589457ea3863ee88d98c2e2?width=448",
-            "https://static.playgama.com/p-img/pg/paper-aquarium-draw-your-own-fish/icon/6894cc343ab14d009ae5f71acb023fe7?width=448"
+            "https://static.playgama.com/p-img/pg/preview/ad386d3a96944c5bb69476630604895e?width=448",
+            "https://static.playgama.com/p-img/pg/icon/79e0ecbe95a0498b91f9063ae2ee7264?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -9738,8 +10229,8 @@
             "incremental-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/tap-arena/big_preview/77371c1c64404520815a78162eba6b0b?width=448",
-            "https://static.playgama.com/p-img/pg/tap-arena/icon/4cb9e4fe6df44737a96afc3f3c65a7d0?width=448"
+            "https://static.playgama.com/p-img/pg/preview/319e073f06da4fb49fe7a7ec2d22bcc4?width=448",
+            "https://static.playgama.com/p-img/pg/icon/f59257e61e01415fb1af7f1d762fdf10?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -11150,7 +11641,7 @@
           "slug": "cozy-art-studio",
           "title": "Cozy Art Studio",
           "description": "Cozy Art Studio is a relaxing drawing game where you run your own tiny art studio. Clients message you with their ideas, you chat, agree on a price and bring every order to life on your graphics tablet, while a sleepy cat naps beside you.\n\nYou don't need to be an artist. Trace the light sketch, tap to fill in the colors, pick shades straight from the reference and add the little touches each client asks for. Every piece earns 1 to 5 stars for clean lines, matching colors and fulfilled wishes. Better work brings bigger pay, tips and a growing reputation.\n\nWhat's inside:\n\n11 kinds of orders: stickers, character and pet portraits, café sweets, house plants, holiday cards, dream rides, sea creatures, fairy-tale art and landscapes from photos, plus rush, VIP and master orders\nLively chats: choose your replies, negotiate the price and meet regulars who come back with their own stories\n13 skills that make drawing easier and business better, from the magnetic pen to smart fill\nA studio to make your own: wallpapers, floors, rugs, curtains, window views, trinkets and cats, with your best works framed on the wall\nA sketchbook for drawing just for fun: no client, no timer, no score\nDaily tasks, a 28-day gift calendar, 41 achievements and seven ranks, from Newbie to Legendary artist\nMorning, sunset and night outside your window, rainy days and soft music\nMade for mouse, finger and stylus, on phones, tablets and computers\nOpen the studio, pour yourself a coffee and draw your way to the coziest studio in town.",
-          "howToPlayText": "Your goal is to grow from a Newbie into a Legendary artist and build the coziest studio in town.\n\nA client writes to you. Open the chat, choose your replies and read the order: what to draw, the wishes, the pay and the deadline.\nAccept the order, try to negotiate a higher price, or decline it.\nTap Draw. Trace the light sketch lines with the Pen, then pick a color and tap the areas with Fill. Use the Eyedropper on the reference to copy the exact colors, and remember the client's wishes.\nTap Finish before the time runs out. You get 1 to 5 stars and earn coins, tips, experience and reputation.\nSpend coins in the Shop on tools, palettes and furniture, decorate the room in Studio, and learn Skills with the points you get for new levels and ranks.\nBetween orders, complete daily tasks, pet the cat, or open the Sketchbook from the Gallery and draw for fun.\nControls on a computer:\n\nDraw with the left mouse button. Zoom with the mouse wheel. Hold Space and drag, or use the Move tool, to move the canvas.\nTools: B Pen, M Marker, F Fill, E Eraser, I Eyedropper, S Stamps, H Move.\nCtrl+Z undo, Ctrl+Y redo, [ and ] brush size, G show or hide the sketch, P pause.\nControls on a phone or tablet:\n\nDraw with a finger or a stylus. Use two fingers to zoom and move the canvas.\nTap with two fingers to undo, with three fingers to redo.\nOn a phone held upright, the chat button at the bottom opens your chats, and you can swipe the room left and right.",
+          "howToPlayText": "Your goal is to grow from a Newbie into a Legendary artist and build the coziest studio in town.\n\nA client writes to you. Open the chat, choose your replies and read the order: what to draw, the wishes, the pay and the deadline.\nAccept the order, try to negotiate a higher price, or decline it.\nTap Draw. Trace the light sketch lines with the Pen, then pick a color and tap the areas with Fill. Use the Eyedropper on the reference to copy the exact colors, and remember the client's wishes.\nTap Finish before the time runs out. You get 1 to 5 stars and earn coins, tips, experience and reputation.\nSpend coins in the Shop on tools, palettes and furniture, decorate the room in Studio, and learn Skills with the points you get for new levels and ranks.\nBetween orders, complete daily tasks, pet the cat, or open the Sketchbook from the Gallery and draw for fun.\nControls on a computer:\n\nDraw with the left mouse button. Zoom with the mouse wheel. Hold Space and drag, or use the Move tool, to move the canvas.\nTools: B Pen, M Marker, F Fill, E Eraser, I Eyedropper, S Stamps, H Move.\nCtrl+Z undo, Ctrl+Y redo, [ and ] brush size, G show or hide the sketch, P pause.\nTo draw with the keyboard, focus the paper and move the pen with the arrow keys. Hold Shift for bigger steps. Press Enter to start or end a stroke, or to use the selected tool. Tab leaves the paper. End moves focus to Finish without sending your drawing.\nControls on a phone or tablet:\n\nDraw with a finger or a stylus. Use two fingers to zoom and move the canvas.\nTap with two fingers to undo, with three fingers to redo.\nOn a phone held upright, the chat button at the bottom opens your chats, and you can swipe the room left and right.",
           "gameURL": "https://playgama.com/export/game/cozy-art-studio?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/cozy-art-studio",
           "genres": [
@@ -11172,10 +11663,16 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/cozy-art-studio/big_preview/cc85d2edd3c342f5a1ca0ac19ee9ec18?width=448",
-            "https://static.playgama.com/p-img/pg/cozy-art-studio/icon/7e6157fd2e5d47beb643b0927015d1f2?width=448"
+            "https://static.playgama.com/p-img/pg/preview/de306b37efc243bfbacfb8aa4e0ebbcb?width=448",
+            "https://static.playgama.com/p-img/pg/icon/2e4fc80884a941e98f4673817a60f87f?width=448"
           ],
-          "videos": [],
+          "videos": [
+            {
+              "playgama_id": "65d45a11e11c45ecb9709fdc381c9fea",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
           "mobileReady": [
             "For Android",
             "For IOS",
@@ -12630,8 +13127,8 @@
             "teams-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/ink-blade/big_preview/606ed5f1ec9a4ab983ef51ba33434c8c?width=448",
-            "https://static.playgama.com/p-img/pg/ink-blade/icon/c5f7c189e3fd4bbf845c559239deaa50?width=448"
+            "https://static.playgama.com/p-img/pg/preview/1a4859e1b78f4955b09500b349706940?width=448",
+            "https://static.playgama.com/p-img/pg/icon/a8f75bd79bb4476684f7e51120f5b996?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -12987,8 +13484,8 @@
             "mahjong-solitaire-online"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/mahjong-tile-club/big_preview/3b4b8ee09c344c1b946f11dbf5e4214f?width=448",
-            "https://static.playgama.com/p-img/pg/mahjong-tile-club/icon/8e78a2efbd0d45819854d28c648717b2?width=448"
+            "https://static.playgama.com/p-img/pg/preview/7dc12b94719548bda2c37ab73e9e2c84?width=448",
+            "https://static.playgama.com/p-img/pg/icon/1fa93efc1bd2404ea89195e93cb612ea?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -13894,8 +14391,8 @@
             "demolition-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/sky-stunt-races/big_preview/5bbac548c47d40b58989795f94f7feef?width=448",
-            "https://static.playgama.com/p-img/pg/sky-stunt-races/icon/04af6cc31e9b4eaf93b012424974586b?width=448"
+            "https://static.playgama.com/p-img/pg/preview/02fd14a36cca4c2e92c0eb4a677034fe?width=448",
+            "https://static.playgama.com/p-img/pg/icon/736c83bb718b472ab9571222f4b2c18c?width=448"
           ],
           "videos": [
             {
@@ -15566,7 +16063,13 @@
           "inGamePurchases": "No",
           "supportedLanguages": [
             "en-US",
-            "ru-RU"
+            "de-DE",
+            "es-ES",
+            "fr-FR",
+            "id-ID",
+            "pt-PT",
+            "ru-RU",
+            "tr-TR"
           ],
           "screenOrientation": {
             "horizontal": true,
@@ -15921,7 +16424,13 @@
             "https://static.playgama.com/p-img/pg/preview/f3581597fe9749dc8a5c0b23e3c9cb6c?width=448",
             "https://static.playgama.com/p-img/pg/icon/eaf3c2eb7ee644f1a1ddc6e98075ae58?width=448"
           ],
-          "videos": [],
+          "videos": [
+            {
+              "playgama_id": "0e1491c2bf374747a485bb07a920ef5d",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
           "mobileReady": [
             "For Android",
             "For IOS",
@@ -15942,7 +16451,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/fill-and-swim?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -17258,7 +17767,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/break-the-egg-and-run-away?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -17594,8 +18103,8 @@
             "resource-management-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/f19c4ce8f74d4e8c8275e46ac451bb2e?width=448",
-            "https://static.playgama.com/p-img/pg/icon/725015995907448ea98913899cfa3f74?width=448"
+            "https://static.playgama.com/p-img/pg/preview/991b023d993b4341ac3573425947cd44?width=448",
+            "https://static.playgama.com/p-img/pg/icon/0d5e4531f6974abfa142763af70e3ee6?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -19165,8 +19674,8 @@
             "incremental-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/900911f49a5b4349b8b1424a1edb9a0b?width=448",
-            "https://static.playgama.com/p-img/pg/icon/4ed344bd65fc4c26911b304e912f56fa?width=448"
+            "https://static.playgama.com/p-img/pg/preview/3fd9256dd9af4a4a9e7dffae24fc67fd?width=448",
+            "https://static.playgama.com/p-img/pg/icon/b0490629cf994747b45ac59cd7c3559b?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -20699,8 +21208,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/explainable-minesweeper/big_preview/fe2447f02d424315962bf768198bffdc?width=448",
-            "https://static.playgama.com/p-img/pg/explainable-minesweeper/icon/373b464862294c3191546f88e5276afa?width=448"
+            "https://static.playgama.com/p-img/pg/preview/e648ebb9855c424c96128a436f5b009a?width=448",
+            "https://static.playgama.com/p-img/pg/icon/cf612178bf9546d392d22e39d1f2cd89?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -21665,8 +22174,8 @@
             "action-rpg"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/7e9f75c3004c462ea01077953719d2f8?width=448",
-            "https://static.playgama.com/p-img/pg/icon/0109d4d23fef438da70f556e345becf7?width=448"
+            "https://static.playgama.com/p-img/pg/victory-over-the-monster/big_preview/e7445d21b8e6482390980205041e575f?width=448",
+            "https://static.playgama.com/p-img/pg/victory-over-the-monster/icon/af05808dbc3b45548cc3d3667e70e40c?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -23967,7 +24476,7 @@
           "id": "127215",
           "slug": "police-chase-car-crash-3d",
           "title": "Police Chase: Car Crash 3D",
-          "description": "Police Chase: Car Crash 3D is a car chase game in three big open cities: escape the cops through busy streets, and every big crash plays in slow motion. Pick Bay City with its suspension bridges and seaside towers, Hill Valley with steep streets, tunnels and a river, or Port Docks with container yards, cranes and canals. Each city has about 28 km of roads with downtown, suburbs, docks, industry, parks and farms, people on the pavements, birds, boats and traffic. Cars crumple where they are hit, wheels fly off, glass and sparks scatter, lamp posts and benches go flying. Squeeze past traffic to fill your nitro, ram police cars to take them down, jump off ramps and hill crests, and dodge roadblocks, spike strips, a helicopter and SWAT vans as the heat rises. Day turns to night and the weather changes. Real engine, siren and tyre recordings, and a tired dispatcher who comments on your driving over the police radio. 6 cars with upgrades, daily jobs, a Rush Arena mode against bots, a leaderboard and 19 languages.",
+          "description": "Police Chase: Car Crash 3D is a car chase game in three big open cities: escape the cops through busy streets, and every big crash plays in slow motion. Pick Bay City with its suspension bridges and seaside towers, Highridge with steep streets, tunnels and a river, or Port Town with container yards, cranes and canals. Each city has about 28 km of roads with downtown, suburbs, docks, industry, parks and farms, people on the pavements, birds, boats and traffic. Cars crumple where they are hit, wheels fly off, glass and sparks scatter, lamp posts and benches go flying. Squeeze past traffic to fill your nitro, ram police cars to take them down, jump off ramps and hill crests, and dodge roadblocks, spike strips, a helicopter and SWAT vans as the heat rises. Day turns to night and the weather changes. Real engine, siren and tyre recordings, and a tired dispatcher who comments on your driving over the police radio. 17 cars with upgrades, daily jobs, a Rush Arena mode against bots, a leaderboard and 19 languages.",
           "howToPlayText": "Escape as long as you can. The run ends when your car is wrecked or when you stay stopped next to a police car until you are busted; once per run you can watch an ad to repair the car and keep going. Pass cars closely to fill nitro, ram police cars to take them down, use ramps and hill crests for air time, avoid roadblocks and spike strips. Coins buy new cars and upgrades in the garage; pick the city under the Drive button. PC: W or Up to accelerate, S or Down to brake (hold it when stopped to reverse), A/D or Left/Right to steer, Space for a handbrake drift, Shift or N for nitro, H for the horn, P to pause. Mobile: push the stick on the left up to drive and sideways to steer, pull it down to brake; nitro, horn and handbrake buttons are on the right.",
           "gameURL": "https://playgama.com/export/game/police-chase-car-crash-3d?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/police-chase-car-crash-3d",
@@ -24643,8 +25152,8 @@
             "beauty-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/makeup-stories-asmr-beauty/big_preview/21efeac6ef124e7e874d94b519692bca?width=448",
-            "https://static.playgama.com/p-img/pg/makeup-stories-asmr-beauty/icon/50aa6890998f450b8b2afe17df1bcb14?width=448"
+            "https://static.playgama.com/p-img/pg/preview/90301fe2b51f44858d0eb8bb12b14b78?width=448",
+            "https://static.playgama.com/p-img/pg/icon/713e0434825f40a0b83f216e3ba0a109?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -26019,7 +26528,7 @@
         {
           "id": "127120",
           "slug": "basket-sort-puzzle",
-          "title": "Basket Sort Puzzle",
+          "title": "Deliver Sort Puzzle",
           "description": "Basket Sort Puzzle is a colorful marble-sorting puzzle that's easy to learn and tricky to master. Tap a box to spill its marbles onto the conveyor. Each marble rides around the loop and drops into the basket of the same color. Fill a basket with three marbles and it rolls off as a cart to the delivery truck. Empty every box to complete the level! Plan your taps carefully: the conveyor only holds so many marbles. If it fills up with colors that no basket can take, the level is over. Boxes in the back stay closed until you clear the way, so think a few moves ahead. Features: 116 levels that go from relaxing to brain-teasing, smooth marble physics and a cheerful delivery truck finale, a GET BOX power-up that brings matching baskets to the front when you're stuck, and a short tutorial on the first level.",
           "howToPlayText": "Tap or click a box to open it and spill its marbles onto the conveyor. Marbles drop into the basket of the same color; fill a basket with three marbles and it rolls off to the delivery truck. Empty every box to complete the level, but don't let the conveyor fill up with colors that no basket can take. Boxes in the back stay closed until you clear the way, so plan a few moves ahead. Stuck? Use the GET BOX power-up to bring matching baskets to the front. Controls: mouse click on desktop, tap on touch screens.",
           "gameURL": "https://playgama.com/export/game/basket-sort-puzzle?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
@@ -26042,8 +26551,8 @@
             "ai-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/basket-sort-puzzle/big_preview/4a99d99c318541d2a3bb87e78df525a9?width=448",
-            "https://static.playgama.com/p-img/pg/basket-sort-puzzle/icon/21a9c5b5e03e43138f45f994bfccb161?width=448"
+            "https://static.playgama.com/p-img/pg/preview/69a5cd2fa8b3472d8c6567803eef5128?width=448",
+            "https://static.playgama.com/p-img/pg/icon/248719b66924496c87334fc3d9a2739b?width=448"
           ],
           "videos": [
             {
@@ -28383,8 +28892,8 @@
           "id": "126979",
           "slug": "voxplode-destruction-sim",
           "title": "Voxplode: Destruction Sim",
-          "description": "Everything is made of voxels, and everything breaks. Knock a wall down with a sledgehammer, bring a building down with C4, watch glass shatter, fire spread and debris fly. Take out the supports and the storey fails, and everything above comes down. A city to demolish: suburbs, downtown, industry, harbor, construction site, farm and a mansion. Demolition jobs pay for bringing the target down; heists give you 60 seconds to escape with the loot, straight through the walls. Tools from sledgehammer and chainsaw to nuke, black hole, tornado and orbital laser, plus a tank, a bulldozer and a wrecking-ball crane.",
-          "howToPlayText": "Finish contracts: bring the target building down far enough, or carry the valuables out before the alarm runs out. Spend the cash on new tools and upgrades; in the sandbox every tool is free. Computer: WASD to walk, mouse to look, left click to use the tool, right click to aim or for the second action, 1-9 or the mouse wheel to pick a tool, Shift to run, Space to jump, E to grab or get into a vehicle, R to reload, Q to drop, Tab for the map, Esc to pause. Phone: left stick to walk, swipe on the right to look, on-screen buttons for the tool, jump and actions.",
+          "description": "Everything is made of voxels, and everything breaks. Knock a wall down with a sledgehammer, burn through concrete with thermite, blow a doorway with a breaching charge, set a house on fire with a molotov or bring the whole building down with C4. Take out the supports and the storey fails, and everything above comes down. NEW: play online with friends - create a room, share the code or use quick join, up to 4 players smash the same city together. Contracts on 9 maps (suburbs, downtown, industry, harbor, construction site, farm, mansion, airfield, military base): demolition jobs, precision demolition next to a building you must keep standing, fire-crew missions where you put the fire out, and an open-world sandbox. Tools from sledgehammer and chainsaw to artillery barrage, bunker buster, nuke, black hole, tornado and orbital laser, plus a tank, a bulldozer and a wrecking-ball crane.",
+          "howToPlayText": "Finish contracts: bring the target building down far enough, keep the neighbour intact or put the fire out in time. Spend the cash on new tools and upgrades; in the sandbox every tool is free. Online: PLAY ONLINE in the menu, then host a room or quick join. Computer: WASD to walk, mouse to look, left click to use the tool, right click to aim or for the second action, 1-9 or the mouse wheel to pick a tool, Shift to run, Space to jump, E to grab or get into a vehicle, R to reload, Q to drop, Tab for the map, Esc to pause. Phone: left stick to walk, swipe on the right to look, on-screen buttons for the tool, jump and actions.",
           "gameURL": "https://playgama.com/export/game/voxplode-destruction-sim?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/voxplode-destruction-sim",
           "genres": [
@@ -28410,8 +28919,8 @@
             "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/voxplode-destruction-sim/big_preview/7f7dbd52b1e24de49c2d7b906c015b35?width=448",
-            "https://static.playgama.com/p-img/pg/voxplode-destruction-sim/icon/e0d402ef4cd741839e2a1c6e22297676?width=448"
+            "https://static.playgama.com/p-img/pg/preview/9c0f18452bf741a38ef156ef78c32c48?width=448",
+            "https://static.playgama.com/p-img/pg/icon/d2dad18a30a54bd184adbc7f49071935?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -28541,8 +29050,8 @@
             "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/bee-simulator-mine/big_preview/f8808e9acaa84153a225d3a4b0a64ba0?width=448",
-            "https://static.playgama.com/p-img/pg/bee-simulator-mine/icon/7905246afe944b978b950bbad12ca6e3?width=448"
+            "https://static.playgama.com/p-img/pg/preview/9ce4280b2ea5425aa0f245f69ab7d33d?width=448",
+            "https://static.playgama.com/p-img/pg/icon/1b423baaee8848129cf4457e71ff7c28?width=448"
           ],
           "videos": [
             {
@@ -29293,7 +29802,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/1-guns-vs-zombies?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -30874,8 +31383,8 @@
             "2-player-arcade"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/carmaniaio/big_preview/d7695512ca8744b6ae82de3021edebd8?width=448",
-            "https://static.playgama.com/p-img/pg/carmaniaio/icon/09c1ceb618fb447db42b4a7f1515bc83?width=448"
+            "https://static.playgama.com/p-img/pg/preview/ba8ea0159e114695b83edd53e9d93cb6?width=448",
+            "https://static.playgama.com/p-img/pg/icon/80163576407c47dfa362c3cecec1bbe6?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -31318,8 +31827,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/snack-stack/big_preview/4eb2f2a8a7b541c7b13026d630ca9bd8?width=448",
-            "https://static.playgama.com/p-img/pg/snack-stack/icon/43a2961cb06447f7a1fae8656a3c45a4?width=448"
+            "https://static.playgama.com/p-img/pg/preview/e7749cafc6ba4122bd2513d4a531ea96?width=448",
+            "https://static.playgama.com/p-img/pg/icon/2735c8908e7b4289b6e996ccb726681a?width=448"
           ],
           "videos": [
             {
@@ -31744,7 +32253,7 @@
           "slug": "cozy-puzzles",
           "title": "Cozy Puzzles",
           "description": "Choose from 1,707 pictures in 56 collections, from red pandas and coral reefs to Paris at sunset. Start with 16 pieces or take on a 1,024-piece puzzle. On larger boards you can work on one section at a time.\n\nDrag pieces onto the table. Matching edges snap together, and you can move a whole group at once. Zoom in to see the details or step back to check the full picture. Your progress is saved between sessions.\n\nCollect your finished pictures in an album. Earn coins and stars to unlock more collections, frames, table textures and music. There's a new daily puzzle, weekly tasks and a reward calendar. You can also make a puzzle from your own photo. To pick it up later, choose the same photo again.",
-          "howToPlayText": "The goal is to complete the selected picture from all pieces.\n\n1. Open a collection and choose an image.\n2. Select a difficulty from 16 to 1024 pieces.\n3. Drag pieces onto the puzzle table.\n4. Matching pieces snap together near the correct position.\n5. Connected pieces form a group and move together.\n6. Zoom and pan the board with the mouse wheel or a pinch gesture on mobile.\n7. Use a hint or auto-solve if you need help.\n8. Complete puzzles to earn coins and stars, unlock collections, and finish tasks.",
+          "howToPlayText": "The goal is to complete the selected picture from all pieces.\n\n1. Open a collection and choose an image.\n2. Select a difficulty from 16 to 1024 pieces.\n   In tray mode, turn on Sections to work on one area at a time (64+ pieces).\n3. Drag pieces onto the puzzle table.\n4. Matching pieces snap together near the correct position.\n5. Connected pieces form a group and move together.\n6. Zoom and pan the board with the mouse wheel or a pinch gesture on mobile.\n7. Use a hint or auto-solve if you need help.\n8. Complete puzzles to earn coins and stars, unlock collections, and finish tasks.",
           "gameURL": "https://playgama.com/export/game/cozy-puzzles?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/cozy-puzzles",
           "genres": [
@@ -31761,10 +32270,16 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/9dd5b5f6e756465ba885cf386e7a864b?width=448",
-            "https://static.playgama.com/p-img/pg/icon/e10571424d4f437c9eb59eeacc8c1ec4?width=448"
+            "https://static.playgama.com/p-img/pg/cozy-puzzles/big_preview/b042983575884814988626eb3f1f0405?width=448",
+            "https://static.playgama.com/p-img/pg/cozy-puzzles/icon/51d9e21502f6453382b4f43964c8e84b?width=448"
           ],
-          "videos": [],
+          "videos": [
+            {
+              "playgama_id": "e8c1ea1ca3c2402c9c698c3fcdd0a122",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
           "mobileReady": [
             "For Android",
             "For IOS",
@@ -33533,8 +34048,8 @@
           "id": "126626",
           "slug": "french-fries-tycoon-farm-to-fryer",
           "title": "French Fries Tycoon: Farm to Fryer",
-          "description": "A blocky farm-to-fryer tycoon. Plant potatoes, dig them up, wash and cut them, fry golden fries and serve a queue of hungry customers. Spend coins on purchase pads: more garden beds, a bigger sack, a hotter fryer and helpers who work on their own. Every few minutes night falls and silly anomalies begin: a potato on legs runs away, a ghost orders fries without potatoes, and the fryer starts to sing.",
-          "howToPlayText": "Move with WASD or the on-screen stick, jump with Space or the arrow button. Walk to a garden bed to plant and harvest potatoes, carry them to the sink and the cutting board, then to the fryer, and hand the fries to the customer at the counter. Step on a purchase pad or tap the Buy button to unlock upgrades. At night, catch the runaway potato for a bonus. Q/E or right mouse drag turns the camera, the mouse wheel zooms.",
+          "description": "A cozy 3D farm-to-snack tycoon: plant potatoes, dig them up, wash and cut them, fry golden fries and serve a queue of hungry customers! Upgrade your farm and kitchen, hire helpers who work on their own, add cheese and soda stations, and collect 10 colorful potato varieties for your album. Complete tasks for rewards, catch runaway potatoes at night and feed polite ghosts. When your cafe is booming, open the Chip Factory: run a full chips production line, season and pack crispy chips, fulfill wholesale truck orders and guard the yard from night thieves.",
+          "howToPlayText": "Move with WASD or the on-screen stick, jump with Space or the arrow button. Walk to a garden bed to plant and harvest potatoes, carry them to the sink and cutting board, then to the fryer, add toppings at the kitchen stations and hand the order to the customer at the counter. Step on a purchase pad or tap the Buy button to unlock upgrades, helpers and new zones; visit the skins stall to change your cook's look and hat. At night, catch the runaway potato for a bonus. In the Chip Factory, keep potatoes, seasonings and packaging moving along the line, repair broken machines, serve the mini-counter, pack wholesale orders and catch thieves before they escape. Q/E or right mouse drag turns the camera, the mouse wheel zooms.",
           "gameURL": "https://playgama.com/export/game/french-fries-tycoon-farm-to-fryer?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/french-fries-tycoon-farm-to-fryer",
           "genres": [
@@ -33557,8 +34072,8 @@
             "pixel-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/8bc93792ffab4954aa560cd1cb89f4e8?width=448",
-            "https://static.playgama.com/p-img/pg/icon/9c8a808e0eb748609b32dd91293e7407?width=448"
+            "https://static.playgama.com/p-img/pg/preview/3b5d2da758774c28b9f4c0738e8948b3?width=448",
+            "https://static.playgama.com/p-img/pg/icon/76d1a16dfad84b1ea0b744be9962b6bb?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -33570,7 +34085,7 @@
             "Male",
             "Female"
           ],
-          "inGamePurchases": "No",
+          "inGamePurchases": "Yes",
           "supportedLanguages": [
             "en-US",
             "ru-RU"
@@ -33750,8 +34265,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/6f34e2dc008345bea82c7c33fe46d3df?width=448",
-            "https://static.playgama.com/p-img/pg/icon/697438c158a445ac89d8e143a19dbbe2?width=448"
+            "https://static.playgama.com/p-img/pg/preview/43f7b764efed433392de080efda94faa?width=448",
+            "https://static.playgama.com/p-img/pg/icon/bd8c194e9c944ee59e7eb525c4befca6?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -35272,8 +35787,8 @@
             "ai-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/ragdoll-revenge-throw-at-annoying-people/big_preview/c7914e759598416785ef44fe4145ed52?width=448",
-            "https://static.playgama.com/p-img/pg/ragdoll-revenge-throw-at-annoying-people/icon/1ad5649ff1ed473ab2d59e5f2a8a7b3e?width=448"
+            "https://static.playgama.com/p-img/pg/preview/88f02b180bba471d871731d407a982b0?width=448",
+            "https://static.playgama.com/p-img/pg/icon/0a7318a25f9d48babb87d96bd51e9e3d?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -36610,8 +37125,8 @@
             "ai-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/smashsite-io/big_preview/93a20d8d7de84eb1bd800fb915278eef?width=448",
-            "https://static.playgama.com/p-img/pg/smashsite-io/icon/328027b8c6c74da4a609147c17b442d5?width=448"
+            "https://static.playgama.com/p-img/pg/preview/01a122b8d6a54a29a4657fde45e634d2?width=448",
+            "https://static.playgama.com/p-img/pg/icon/a94edc18a7414d2394ee491950946634?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -36640,7 +37155,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/smashsite-io?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -37056,8 +37571,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/patchwise/big_preview/932dfb95d5af4251939d9f008bf05b1f?width=448",
-            "https://static.playgama.com/p-img/pg/patchwise/icon/6cb768b78a844724bc38748d40c02611?width=448"
+            "https://static.playgama.com/p-img/pg/preview/037bf815c6c04b74ac9d72c2fc5fe1e7?width=448",
+            "https://static.playgama.com/p-img/pg/icon/e40137796a194f9baaae89185a74b08c?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -37237,8 +37752,8 @@
             "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/sky-wars-battle-of-the-islands/big_preview/c7193ac583984faeb904dbeb31a50086?width=448",
-            "https://static.playgama.com/p-img/pg/sky-wars-battle-of-the-islands/icon/4961b7ca3a4b4615ab9f84fdf5d62b70?width=448"
+            "https://static.playgama.com/p-img/pg/preview/0796c1a0bc98449b937c0155aafd4759?width=448",
+            "https://static.playgama.com/p-img/pg/icon/6131ddce71df42599e277575715eff6d?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -37257,7 +37772,7 @@
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/sky-wars-battle-of-the-islands?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -39222,8 +39737,8 @@
             "67-obby"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/obby-steal-an-egg-the-great-escape/big_preview/23ef601158574587a4a611b9cb1919ea?width=448",
-            "https://static.playgama.com/p-img/pg/obby-steal-an-egg-the-great-escape/icon/8090f136e9ed4649a7cef63b81173671?width=448"
+            "https://static.playgama.com/p-img/pg/preview/083864f554394291ac5a63155351338a?width=448",
+            "https://static.playgama.com/p-img/pg/icon/3bbf4dff9e204ba2a08bd9ba81d52c96?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -40905,9 +41420,9 @@
         {
           "id": "126192",
           "slug": "aura-farm-rng",
-          "title": "Aura Farm: RNG",
-          "description": "Your next roll could become your favourite aura. Aura Farm: RNG is a 3D collection game where random finds shape your adventure. Roll for auras and coins, equip a look you love, then improve your luck and roll speed.\n\nDiscover a catalogue of 65 auras with fire, lightning, wings and cosmic effects. Four special auras come from bosses or crafting. Gather materials, craft potions and luck gloves, and work through daily quests and weekly challenges.\n\nHead into the Wilds for enemies, chests and resources. A growing collection opens deeper regions, while time of day and world events affect which auras you can find. Unlock auto-roll after 25 rolls and keep the search going.\n\nWill your next find fill a gap in the collection or become your new signature look?",
-          "howToPlayText": "Press Roll to receive a random aura and coins. Open Auras, choose My auras and equip a find. Spend coins on luck and roll-speed upgrades. Gather materials in the Wilds and use Crafting to make items. Auto-roll unlocks after 25 rolls.\n\nDesktop: R or Enter to roll; WASD or arrow keys to move; Space to jump; F or a short click on the world to attack the nearest enemy in range. Drag the mouse or use Q/E to turn the camera. Scroll to zoom. Escape closes a panel. Roll shortcuts work outside panels and text fields.\n\nPhone: use the left joystick to move, swipe on the right to turn the camera and pinch outside the joystick area to zoom. Use the on-screen roll, jump and attack buttons.",
+          "title": "Aura Farm: RNG Online",
+          "description": "Roll for rare auras online. Who’ll get Error 404 first? Glitch lasts just three minutes. It’s the only time Error 404 can drop.\n\nIn Aura Farm: RNG Online, every roll gives you an aura and coins. You automatically join a public room with up to 16 players. Equip Phoenix and everyone nearby can see your fiery wings. Chat, compare your finds and explore the 3D world together. You each have your own collection, battles and rewards.\n\nThere are 65 auras to collect. Spend coins on luck and faster rolls, then head through the gates to gather materials and brew potions. Eight auras only drop during events. For four more, hunt down bosses or craft the auras yourself.",
+          "howToPlayText": "Try to collect all 65 auras. Press Roll to get an aura and coins. Open Auras, select My auras, pick one and press Equip. Auto-roll unlocks after 25 rolls.\n\nYou join a public room automatically. Other players see your saved nickname. Open Chat to read recent messages. Select the players icon to mute someone or turn off chat.\n\nOn a computer, move with WASD or the arrow keys. Press Space to jump and R to roll. Drag or use Q and E to turn the camera. Scroll to zoom. Press F or click briefly in the world to attack the nearest enemy in range. Press T to chat and Enter to send. Press Esc to close chat and keep your draft in this room.\n\nOn a phone, use the left joystick to move. Swipe on the right to look around. Pinch or spread two fingers outside the joystick area to zoom. Tap Roll to get an aura, the arrow to jump and the sword to attack. Tap Chat to type and Send to post.",
           "gameURL": "https://playgama.com/export/game/aura-farm-rng?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/aura-farm-rng",
           "genres": [
@@ -40931,10 +41446,16 @@
             "ai-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/468a6e9911d24f2da5803503b812f52c?width=448",
-            "https://static.playgama.com/p-img/pg/icon/266b41efddd746858e2f4de7f4128eec?width=448"
+            "https://static.playgama.com/p-img/pg/preview/3b7a297cd1dc4ff5ac703737aad98851?width=448",
+            "https://static.playgama.com/p-img/pg/icon/06dc9477f6fa459badc68fdc8d00811c?width=448"
           ],
-          "videos": [],
+          "videos": [
+            {
+              "playgama_id": "5d5417606d33448ca9daf926d9942d4e",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
           "mobileReady": [
             "For Android",
             "For IOS",
@@ -44824,8 +45345,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/the-egg-stealing-master/big_preview/573d1804a78f4c358a394fc27a0384ab?width=448",
-            "https://static.playgama.com/p-img/pg/the-egg-stealing-master/icon/ecea18802bb749ff89033d7c40051d58?width=448"
+            "https://static.playgama.com/p-img/pg/preview/e7439f7e256c49529ee25aae25cbd88b?width=448",
+            "https://static.playgama.com/p-img/pg/icon/86cb8d18c8e64095a80d607b4817d7c9?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -45499,8 +46020,8 @@
           "id": "125874",
           "slug": "dreamy-home",
           "title": "Dreamy Home",
-          "description": "It's not just a game, but a warm and peaceful adventure that helps you feel the magic of ordinary moments. 🌸\n\nOpening box after box, you will find personal items and lovingly find the perfect place for them. Room by room, step by step, you will assemble mosaics of memories and emotional stories hidden in simple objects.\n\nThere's no need to rush - enjoy the process: create cosiness, decorate, arrange and let the space tell its story without words. It's a calming activity where there is no rush, only calm and contentment. 🍃\n\nFrom small little things to treasured heirlooms, every object carries a piece of life. As you immerse yourself in the game, you'll reminisce, dream and smile as you unpack an entire life step by step.\n\nImmerse yourself in a cosy world where soft visual details, relaxing sounds and thoughtful gameplay create an atmosphere of warmth and nostalgia. ✨",
-          "howToPlayText": "The game has simple controls.\n\nIf you are playing on a computer:\n- Click on an item with the mouse;\n- Hold down the mouse key and drag the item to the desired location.\n\nIf you are playing on a smartphone:\n- Tap the item with your finger;\n- Hold your finger on the touchscreen and drag the item to the desired location.\n\nThere are also 3 boosters available to you:\n- Hint (light bulb icon). Sets the item to its correct location;\n- Freeze. Freezes the timer for 60 seconds;\n- Compass. Will show the location of any 4 items.",
+          "description": "It's not just a game, but a warm and peaceful adventure that helps you feel the magic of ordinary moments. 🌸\n\nOpening box after box, you will find personal items and lovingly find the perfect place for them. Room by room, step by step, you will assemble mosaics of memories and emotional stories hidden in simple objects.\n\nEnjoy the process: create cosiness, decorate, arrange and let the space tell its story without words. It's a calming activity where there is only calm and contentment. 🍃\n\nFrom small little things to treasured heirlooms, every object carries a piece of life. As you immerse yourself in the game, you'll reminisce, dream and smile as you unpack an entire life step by step.\n\nImmerse yourself in a cosy world where soft visual details, relaxing sounds and thoughtful gameplay create an atmosphere of warmth and nostalgia. ✨",
+          "howToPlayText": "Place every item in its matching spot before time runs out. The countdown starts when you first click or tap the box. Use your mouse or finger to drag each item, then release it to place it. Hint places one item for you. Freeze pauses the timer for 30 seconds. Compass highlights the correct spots for up to four items.",
           "gameURL": "https://playgama.com/export/game/dreamy-home?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/dreamy-home",
           "genres": [
@@ -46039,8 +46560,8 @@
             "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/ragdoll-robots-sandbox/big_preview/0fe2696e029143f3bf551cdaff887eec?width=448",
-            "https://static.playgama.com/p-img/pg/ragdoll-robots-sandbox/icon/952631ce4fbc4a9f863d5384c38e5848?width=448"
+            "https://static.playgama.com/p-img/pg/preview/7b121629126948f492a62ba90c478b5b?width=448",
+            "https://static.playgama.com/p-img/pg/icon/b0921810fb6f408491809d2bbc463218?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -46798,7 +47319,13 @@
             "https://static.playgama.com/p-img/pg/preview/d7b34293aff742c19e856cad2bfc0bfb?width=448",
             "https://static.playgama.com/p-img/pg/icon/77105f40e8e24b0a85cc50477bfb33a5?width=448"
           ],
-          "videos": [],
+          "videos": [
+            {
+              "playgama_id": "998448431a794d1695a7bbec05662c72",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
           "mobileReady": [
             "For Android",
             "For IOS",
@@ -59376,8 +59903,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/jelly-links/big_preview/636458465531434785dedaccdc6145b6?width=448",
-            "https://static.playgama.com/p-img/pg/jelly-links/icon/f1190eaf255a436b9de9db0ddd8ad656?width=448"
+            "https://static.playgama.com/p-img/pg/preview/ed223636bc8b45679c4e2ea7d9273f85?width=448",
+            "https://static.playgama.com/p-img/pg/icon/8444769ec5864579b50f9cceea93f2bc?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -61955,8 +62482,8 @@
             "resource-management-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/fantasy-soccer-manager/big_preview/475ee1771dce424ebf965234eec1e6ed?width=448",
-            "https://static.playgama.com/p-img/pg/fantasy-soccer-manager/icon/188c9cbf79a54cc59a58a6134f8f283d?width=448"
+            "https://static.playgama.com/p-img/pg/preview/031ee39983e748a99744dd1af03ea8cb?width=448",
+            "https://static.playgama.com/p-img/pg/icon/9bfd8d62e8ad4b16a4ef5d06a9e29f42?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -68585,8 +69112,8 @@
             "action-adventure"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/guardians-of-tower/big_preview/b0efdd7bfd5a494b8db28da7ac789afc?width=448",
-            "https://static.playgama.com/p-img/pg/guardians-of-tower/icon/baec2ee5666d4edc983ad2acb2e2537a?width=448"
+            "https://static.playgama.com/p-img/pg/preview/12f150a3430e4888b35f8d8275f7e91c?width=448",
+            "https://static.playgama.com/p-img/pg/icon/ae54b5af3937459a9cb190dd010542a0?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -68724,8 +69251,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/home-run-infinity/big_preview/2908d6eac3c84dab99a492070ddd0292?width=448",
-            "https://static.playgama.com/p-img/pg/home-run-infinity/icon/aa248fd1cc664e268568b539dc1d3684?width=448"
+            "https://static.playgama.com/p-img/pg/preview/b97b395efd7d42da979418e7b7b6dd30?width=448",
+            "https://static.playgama.com/p-img/pg/icon/c091207b16b6432a9e0e899b19b54efa?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -69230,8 +69757,8 @@
             "animal-clicker"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/flufflings-pocket-pets/big_preview/38936ed0a3154468bf699b268dacb04e?width=448",
-            "https://static.playgama.com/p-img/pg/flufflings-pocket-pets/icon/d82310aab5634fa38727426bd1ed7a93?width=448"
+            "https://static.playgama.com/p-img/pg/preview/1d1526273050457297f5e6baf0b63897?width=448",
+            "https://static.playgama.com/p-img/pg/icon/feb8009a9aac438a95f86562a8de036c?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -75323,8 +75850,8 @@
             "evolution-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/eat-blobs-simulator/big_preview/67cf17bd4834498799d6eba8a5c660c3?width=448",
-            "https://static.playgama.com/p-img/pg/eat-blobs-simulator/icon/f9aaebef277b4aa7bf66874640bf2190?width=448"
+            "https://static.playgama.com/p-img/pg/preview/28cc9d6a2b0a4937946f760ba68fc864?width=448",
+            "https://static.playgama.com/p-img/pg/icon/fb3ccffbea154268840bc34674133771?width=448"
           ],
           "videos": [
             {
@@ -75756,8 +76283,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/2048-knights/big_preview/b46019bd94f84199a856c0b6bde502c7?width=448",
-            "https://static.playgama.com/p-img/pg/2048-knights/icon/2a220b82153942809ed5f8ed9b84679f?width=448"
+            "https://static.playgama.com/p-img/pg/preview/abc0d0c2c10447b19a56abb16c2c366f?width=448",
+            "https://static.playgama.com/p-img/pg/icon/884a6c1e1a90487585cd2957d428b32c?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -75771,7 +76298,17 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ko-KR",
+            "ja-JP",
+            "zh-CN",
+            "es-ES",
+            "pt-PT",
+            "pt-BR",
+            "de-DE",
+            "fr-FR",
+            "ru-RU",
+            "tr-TR"
           ],
           "screenOrientation": {
             "horizontal": false,
@@ -76870,8 +77407,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/cube-sort/big_preview/9991380cbe8a4483b160e8ad21e00679?width=448",
-            "https://static.playgama.com/p-img/pg/cube-sort/icon/2baa6be13d5c4d6a8149b1c41562e5f8?width=448"
+            "https://static.playgama.com/p-img/pg/preview/46928251351e4743abc7eb3256e49851?width=448",
+            "https://static.playgama.com/p-img/pg/icon/553049d4132245d09493c975b0b76ace?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -76885,7 +77422,17 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ko-KR",
+            "ja-JP",
+            "zh-CN",
+            "es-ES",
+            "pt-PT",
+            "pt-BR",
+            "de-DE",
+            "fr-FR",
+            "ru-RU",
+            "tr-TR"
           ],
           "screenOrientation": {
             "horizontal": false,
@@ -77101,8 +77648,8 @@
             "geometry-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/cube-quiz/big_preview/3a9e17f57bc14a5fa65244fee9974fbc?width=448",
-            "https://static.playgama.com/p-img/pg/cube-quiz/icon/5338c55ad9b342f89bfce2811d2494ea?width=448"
+            "https://static.playgama.com/p-img/pg/preview/89b32a36396a4f3791a5d052bdec621a?width=448",
+            "https://static.playgama.com/p-img/pg/icon/daee0fc5b4184059afe606ed2123d8ed?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -77116,7 +77663,17 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ko-KR",
+            "ja-JP",
+            "zh-CN",
+            "es-ES",
+            "pt-PT",
+            "pt-BR",
+            "de-DE",
+            "fr-FR",
+            "ru-RU",
+            "tr-TR"
           ],
           "screenOrientation": {
             "horizontal": false,
@@ -79123,8 +79680,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/hexholm/big-preview/b3c77bed0e6448568d83321c53ae818d?width=448",
-            "https://static.playgama.com/p-img/pg/icon/f31de36b054e4c10bed66800f0047b9e?width=448"
+            "https://static.playgama.com/p-img/pg/preview/9a30ea15d85a4ab98c39d62f41623edc?width=448",
+            "https://static.playgama.com/p-img/pg/icon/c6849abe5233473b9eda60fc5bd32e7f?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -79139,13 +79696,14 @@
           "inGamePurchases": "No",
           "supportedLanguages": [
             "en-US",
-            "de-DE",
-            "es-ES",
-            "fr-FR",
-            "it-IT",
             "ko-KR",
+            "ru-RU",
+            "es-ES",
             "pt-PT",
-            "ru-RU"
+            "pt-BR",
+            "fr-FR",
+            "de-DE",
+            "it-IT"
           ],
           "screenOrientation": {
             "horizontal": false,
@@ -80384,12 +80942,12 @@
         },
         {
           "id": "123411",
-          "slug": "stick-roll-arena",
-          "title": "Stick Roll Arena",
-          "description": "Challenge your skills in Stick Roll Arena !\n\n\n\nRoll the dice to summon your stickman army and push the enemy team off the platform.\n\nUse strategy and timing to defeat your opponents in exciting 1v1 battles.\n\n\n\nFeatures:\n\n- Unique colorful stickmans\n\n- Satisfying push mechanics and physics\n\n- Simple one-touch controls\n\n- Addictive gameplay with increasing difficulty\n\n- Beatiful vibrant graphics\n\n\n\nCan you become the ultimate arena champion? Roll the dice and find out !",
+          "slug": "dice-army",
+          "title": "Dice Army",
+          "description": "Challenge your skills in Dice Army!\n\n\n\nRoll the dice to summon your stickman army and push the enemy team off the platform.\n\nUse strategy and timing to defeat your opponents in exciting 1v1 battles.\n\n\n\nFeatures:\n\n- Unique colorful stickmans\n\n- Satisfying push mechanics and physics\n\n- Simple one-touch controls\n\n- Addictive gameplay with increasing difficulty\n\n- Beatiful vibrant graphics\n\n\n\nCan you become the ultimate arena champion? Roll the dice and find out !",
           "howToPlayText": "- Tap / Click anywhere on the screen to roll the dice\n\n- Your stickmen will automatically push the enemy team\n\n- Time your rolls correctly to summon more warriors\n\n- Push all red opponents off the arena to win!\n\n\n\nSimple one-tap controls. Easy to learn, fun to play!",
-          "gameURL": "https://playgama.com/export/game/stick-roll-arena?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
-          "playgamaGameUrl": "https://playgama.com/game/stick-roll-arena",
+          "gameURL": "https://playgama.com/export/game/dice-army?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
+          "playgamaGameUrl": "https://playgama.com/game/dice-army",
           "genres": [
             "action",
             "strategy",
@@ -80405,10 +80963,16 @@
             "timing-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/stick-roll-arena/big_preview/6dd23e7f4b3e4ba89ac7c68f68d996c3?width=448",
-            "https://static.playgama.com/p-img/pg/stick-roll-arena/icon/b2a9cdcfc0464ee08b82c87cfd5b2c8a?width=448"
+            "https://static.playgama.com/p-img/pg/dice-army/big_preview/a9eea62675214c7b87e483083cd250ce?width=448",
+            "https://static.playgama.com/p-img/pg/dice-army/icon/87daeeaa4a3040c69bfb8f7564e93f62?width=448"
           ],
-          "videos": [],
+          "videos": [
+            {
+              "playgama_id": "0286f719ea5d4f3f9523af90e4652937",
+              "external_url": "",
+              "type": "gameplay"
+            }
+          ],
           "mobileReady": [
             "For Android",
             "For IOS",
@@ -80426,7 +80990,7 @@
             "horizontal": false,
             "vertical": true
           },
-          "embed": "<iframe src='https://playgama.com/export/game/stick-roll-arena?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
+          "embed": "<iframe src='https://playgama.com/export/game/dice-army?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
         {
           "id": "123410",
@@ -81872,8 +82436,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/arrow-escape-3d/big-preview/9a5951ab93dd48068023513c77130c54?width=448",
-            "https://static.playgama.com/p-img/pg/icon/06ff77c1ebc547b280b7a08ee920e615?width=448"
+            "https://static.playgama.com/p-img/pg/preview/3a41e3c5e501457a8b6c837d6ea3caa0?width=448",
+            "https://static.playgama.com/p-img/pg/icon/c4260f007727481c92675b2252e6c01b?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -81887,10 +82451,20 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ko-KR",
+            "ja-JP",
+            "zh-CN",
+            "es-ES",
+            "pt-PT",
+            "pt-BR",
+            "de-DE",
+            "fr-FR",
+            "ru-RU",
+            "tr-TR"
           ],
           "screenOrientation": {
-            "horizontal": false,
+            "horizontal": true,
             "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/arrow-escape-3d?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
@@ -89042,8 +89616,8 @@
             "sandbox-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/car-crash-sandbox/big_preview/27cc6ed862204c288a8e0460ac7d5e09?width=448",
-            "https://static.playgama.com/p-img/pg/car-crash-sandbox/icon/4b11607e9678495dabc5f5861e7ece0e?width=448"
+            "https://static.playgama.com/p-img/pg/preview/9fa9fba376594a96a195bfb6e76e9a7c?width=448",
+            "https://static.playgama.com/p-img/pg/icon/869c08e2d1fa49f293d60422117365ed?width=448"
           ],
           "videos": [
             {
@@ -97709,8 +98283,8 @@
             "italian-brainrot"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/ca56a442f1584d89a5150ba8186012cc?width=448",
-            "https://static.playgama.com/p-img/pg/icon/442bf39c5dde4d1a80d0710ee176627c?width=448"
+            "https://static.playgama.com/p-img/pg/preview/93e7a788d7e64c9887103159f14c2dbe?width=448",
+            "https://static.playgama.com/p-img/pg/icon/fc765cdc7f8e450a8f0c235947d27793?width=448"
           ],
           "videos": [
             {
@@ -104039,7 +104613,7 @@
         {
           "id": "119701",
           "slug": "commit",
-          "title": "Miniko: Isometric Puzzle",
+          "title": "Commit: Isometric Puzzle",
           "description": "An isometric puzzle where you must eat all the food without getting trapped. Slide, teleport, push boxes, drag tiles, and use bombs, keys, and gears to find the perfect route. Easy to learn, hard to master!",
           "howToPlayText": "Eat all the food without getting trapped. Click or tap a tile to move in a straight line or diagonal, drag movable tiles, and press Undo if you make a mistake.",
           "gameURL": "https://playgama.com/export/game/commit?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
@@ -104050,8 +104624,8 @@
           ],
           "tags": [],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/dd3c0d047abc4d3fa43a0a98f9b2ed6c?width=448",
-            "https://static.playgama.com/p-img/pg/icon/14d14de4c4a14787bf838d05e9de6312?width=448"
+            "https://static.playgama.com/p-img/pg/preview/f133400c95414eaaa01a529c7056ea46?width=448",
+            "https://static.playgama.com/p-img/pg/icon/72ce018d8dc6461a9cd84dd8d1a34858?width=448"
           ],
           "videos": [
             {
@@ -104990,8 +105564,8 @@
           ],
           "tags": [],
           "images": [
-            "https://static.playgama.com/p-img/pg/checkmate/big_preview/3bb3bd4c35424438b415118fcb5eee27?width=448",
-            "https://static.playgama.com/p-img/pg/checkmate/icon/45c1e7e723094ad1b01ffaf7e5be5fb4?width=448"
+            "https://static.playgama.com/p-img/pg/preview/9e446e41605a484a8b0f302f0d5b6ce9?width=448",
+            "https://static.playgama.com/p-img/pg/icon/7cf9953730fd4822a3ab3d1c439d796c?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -122531,8 +123105,8 @@
             "gam-supported-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/preview/bcdafab3d3b649bb85f7dd872c4879f2?width=448",
-            "https://static.playgama.com/p-img/pg/icon/3091c68766c34e54a87a812a8aaf6abc?width=448"
+            "https://static.playgama.com/p-img/pg/preview/f7d0a9613c944372a964615c2ee4427a?width=448",
+            "https://static.playgama.com/p-img/pg/icon/50fe679de3314e33acb51ed3f2e23970?width=448"
           ],
           "videos": [
             {
@@ -142164,8 +142738,8 @@
             "android-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/cookie-match/big-preview/7d81fa6d1f0a49cb8447100020a44d89?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-108865/icon/7211ff969f8863d864c3833a8eb7f1a3d85bf2e97e3783f1c9f8ee7a7360bc2b?width=448"
+            "https://static.playgama.com/p-img/pg/preview/6179fbc683644c46b0e648425535c272?width=448",
+            "https://static.playgama.com/p-img/pg/icon/f965f718faa443b6b862a8d4d2a38393?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -142179,7 +142753,15 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ko-KR",
+            "ja-JP",
+            "zh-CN",
+            "pt-PT",
+            "pt-BR",
+            "es-ES",
+            "tr-TR",
+            "ar-EG"
           ],
           "screenOrientation": {
             "horizontal": false,
@@ -146197,8 +146779,8 @@
             "1-player-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/dot-and-dot/big-preview/bea797d8b4de4676a65e8793ef7bebeb?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-99707/icon/4911c3e20b9606c2fe806bbf96ee2766f686fcd272b9b29d519af43ad24c8f26?width=448"
+            "https://static.playgama.com/p-img/pg/preview/4d054e912d0b4120a56a5927ef9b0c80?width=448",
+            "https://static.playgama.com/p-img/pg/icon/51d99f3826b74b6bb2186737e8d850c0?width=448"
           ],
           "videos": [],
           "mobileReady": [
@@ -146212,7 +146794,15 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ko-KR",
+            "ja-JP",
+            "zh-CN",
+            "pt-PT",
+            "pt-BR",
+            "es-ES",
+            "tr-TR",
+            "ar-EG"
           ],
           "screenOrientation": {
             "horizontal": false,
@@ -152845,8 +153435,8 @@
             "construct-games-online"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/help-tricky-story-a-complicated-story/big-preview/8d78d93e7912453995ead17fe2b9cd24?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-97399/icon/d75c5cdf89c41465a6708f37debe059c2874e4abefba2f35ddfc681f2e97ecb3?width=448"
+            "https://static.playgama.com/p-img/pg/help-tricky-story-a-complicated-story/big_preview/6501a2708089444ab88967dde780e0be?width=448",
+            "https://static.playgama.com/p-img/pg/help-tricky-story-a-complicated-story/icon/8cd2522ce733464bba9e5dca50dc6915?width=448"
           ],
           "videos": [
             {
@@ -155105,7 +155695,7 @@
           "id": "92819",
           "slug": "4-colors",
           "title": "4 Colors",
-          "description": "Get ready to challenge up to three computer opponents in this game!\n\nStrategize your moves and be the first to get rid of your cards by matching them by color or number.\n\nBut be careful, if you forget to shout \"\"Uno\"\" when you have only one card left, you'll face a penalty of two extra cards!\n\nAnd don't forget about the action cards – they can bring a whole new level of chaos and confusion to the game!",
+          "description": "Challenge friends and rivals online in 4 Colors, the multiplayer card game where every move counts! Match colors and numbers, use special cards, and be first to empty your hand.\n\nFeatures:\n\n- Online matches for 2 or 4 players and private rooms\n- Practice against AI\n- Skip, Reverse, Draw Two, Wild and Wild +3\n- Tap \"1\" when you have one card left!\n- Strategic draws, avatars and emojis\n- Customizable tables and spectator mode\n- Rejoin after a disconnect\n\nReady to win?",
           "howToPlayText": "Ready to make your move?\n\nClick or tap the card you want to play!\n\nIf you don't have a card that matches the color or number, draw a card from the deck and try again.\n\nRemember, every move counts in this game, so choose wisely and be strategic!",
           "gameURL": "https://playgama.com/export/game/4-colors?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/4-colors",
@@ -155120,8 +155710,8 @@
             "borwser-games"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/4-colors/big-preview/f47945bab8724f42a0911e6909328a08?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-92819/icon/c97d0d7d18d2adcd12ee5a75e0bd130fb7d37f952d9c20b1a6aad6db1f531c11?width=448"
+            "https://static.playgama.com/p-img/pg/preview/e3fa58238b624d93b1568aea098f17c3?width=448",
+            "https://static.playgama.com/p-img/pg/icon/324d5be176554ec382f738f70a085e67?width=448"
           ],
           "videos": [
             {
@@ -155141,11 +155731,23 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "es-ES",
+            "hi-IN",
+            "ja-JP",
+            "it-IT",
+            "fr-FR",
+            "pt-PT",
+            "ar-EG",
+            "id-ID",
+            "de-DE",
+            "ru-RU",
+            "zh-CN",
+            "tr-TR"
           ],
           "screenOrientation": {
             "horizontal": true,
-            "vertical": false
+            "vertical": true
           },
           "embed": "<iframe src='https://playgama.com/export/game/4-colors?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1' allow='fullscreen; accelerometer; camera; clipboard-read; clipboard-write; screen-wake-lock; speaker-selection; web-share; geolocation; gyroscope; microphone; xr-spatial-tracking; autoplay; encrypted-media; picture-in-picture; payment; publickey-credentials-get; publickey-credentials-create; storage-access; attribution-reporting; browsing-topics' frameborder='0' width='800' height='450'></iframe>"
         },
@@ -156055,8 +156657,8 @@
           "id": "90497",
           "slug": "melon-maker-fruit-game",
           "title": "Melon Maker : Fruit Game",
-          "description": "Merge the same fruits to keep making it bigger and finally match melon.\nChallenge yourself with all other players around the world to make the biggest melon!\nDon't let your fruit out of the box! Otherwise, you will lose",
-          "howToPlayText": "Tap the screen to drop the fruit.",
+          "description": "Melon Maker : Fruit Game is a relaxing physics-based fruit merge puzzle game. Drop cute fruits into the box and combine matching pairs to evolve them into larger fruits, working your way up to a giant watermelon while keeping the box from overflowing. Unlock five fun visual themes including Fruits, Winter, Animals, Sea, and Halloween, and aim for a new high score on desktop or mobile.",
+          "howToPlayText": "Tap the screen to drop the fruit and merge the same ones to keep making it bigger and finally match melon.\nChallenge yourself with all other players around the world to make the biggest melon!\nDon't let your fruit out of the box! Otherwise, you will lose.",
           "gameURL": "https://playgama.com/export/game/melon-maker-fruit-game?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/melon-maker-fruit-game",
           "genres": [
@@ -156073,8 +156675,8 @@
             "unity-games-online"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/melon-maker-fruit-game/big-preview/4b6e014f7a5445e898d35dcacc548273?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-90497/icon/aed6a34f0907bf19bb78936d9f72118bd9328260a020270e40b78996b7f4579f?width=448"
+            "https://static.playgama.com/p-img/pg/preview/6651cccc2b804845a3871b8841d3a773?width=448",
+            "https://static.playgama.com/p-img/pg/icon/1b6d6dd6744e49ab89d5341fb3b89a9a?width=448"
           ],
           "videos": [
             {
@@ -156094,7 +156696,8 @@
           ],
           "inGamePurchases": "No",
           "supportedLanguages": [
-            "en-US"
+            "en-US",
+            "ru-RU"
           ],
           "screenOrientation": {
             "horizontal": true,
@@ -161968,8 +162571,8 @@
           "id": "50",
           "slug": "crazy-sheep",
           "title": "Crazy Sheep",
-          "description": "Crazy Sheep is a fun puzzle-platformer where you help a clumsy sheep overcome obstacles by building a bridge with different items. Available for free online, it features engaging physics challenges. Playable on any device, it's perfect for those who love light-hearted, casual games.",
-          "howToPlayText": "Help the sheep get to the other side.\nTo do this, you need to build a bridge from objects.\nThis is very difficult to do, you need to have a quick reaction and a lot of patience.\nIn addition, the sheep is very clumsy, and any unevenness in the bridge will prevent it from passing across it.",
+          "description": "Crazy Sheep is a challenging and fun casual game where you help a clumsy sheep get safely to the other side by building a bridge from moving blocks. The game tests your reflexes and patience, as you'll need to stop the moving blocks at just the right moment to create a smooth path for the sheep to cross. Can you time your moves perfectly and help the sheep reach the other side?",
+          "howToPlayText": "Help the sheep get to the other side.\nTo do this, you need to build a bridge from objects.\nThis is very difficult to do, you need to have a quick reaction and a lot of patience.\nIn addition, the sheep is very clumsy, and any unevenness in the bridge will prevent it from passing across it.\n\nCan you help the sheep? Let's check it now!",
           "gameURL": "https://playgama.com/export/game/crazy-sheep?clid=p_a383bcc2-0945-44fa-ad7d-bd13a7ad12e1",
           "playgamaGameUrl": "https://playgama.com/game/crazy-sheep",
           "genres": [
@@ -161985,8 +162588,8 @@
             "unity-games-online"
           ],
           "images": [
-            "https://static.playgama.com/p-img/pg/crazy-sheep/big-preview/d7dc5aa3bf55427ea8067d8468dd7595?width=448",
-            "https://static.playgama.com/p-img/pg/backfill/game-50/icon/49b1b82128ee059edd5e87c105aca323747f3ae5ad0f4e9a63b416453f9b034e?width=448"
+            "https://static.playgama.com/p-img/pg/preview/5f1dfd355b584068a3b10e1ad552c751?width=448",
+            "https://static.playgama.com/p-img/pg/icon/2a817750151249ea832dd209094d44b2?width=448"
           ],
           "videos": [
             {
